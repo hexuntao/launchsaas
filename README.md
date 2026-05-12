@@ -110,6 +110,14 @@ The planned v0.1 worker lives in `apps/worker` and will own Trigger.dev queues a
 
 See [`docs/product/V0_1_DEVELOPMENT_PLAN.md`](./docs/product/V0_1_DEVELOPMENT_PLAN.md), [`docs/product/V0_1_TASK_BREAKDOWN.md`](./docs/product/V0_1_TASK_BREAKDOWN.md), and [`docs/product/V0_1_ACCEPTANCE.md`](./docs/product/V0_1_ACCEPTANCE.md).
 
+## v0.1 Development Entry Points
+
+- Product requirements: [`docs/product/LAUNCHSAAS_V0_1_PRD.md`](./docs/product/LAUNCHSAAS_V0_1_PRD.md)
+- Task execution order: [`docs/product/V0_1_TASK_BREAKDOWN.md`](./docs/product/V0_1_TASK_BREAKDOWN.md)
+- Acceptance checklist: [`docs/product/V0_1_ACCEPTANCE.md`](./docs/product/V0_1_ACCEPTANCE.md)
+- Architecture boundaries: [`docs/engineering/ARCHITECTURE.md`](./docs/engineering/ARCHITECTURE.md)
+- Codex task rules: [`docs/engineering/CODEX_RULES.md`](./docs/engineering/CODEX_RULES.md)
+
 ## License
 
 LaunchSaaS is licensed under the MIT License. See [LICENSE](LICENSE).

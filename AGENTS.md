@@ -18,6 +18,7 @@ LaunchSaaS is a production-grade SaaS starter built on LaunchBase. LaunchBase is
 
 - `apps/web`: primary product app.
 - `apps/docs`: public documentation site powered by Fumadocs.
+- `apps/worker`: planned Trigger.dev worker app for v0.1 background tasks; do not create or implement it before the dedicated TASK.
 - `packages/ui`: shared UI primitives, styles, and fonts.
 - `packages/auth`: Better Auth server/client setup.
 - `packages/db`: Drizzle schema, database client, and migrations config.
@@ -28,6 +29,17 @@ LaunchSaaS is a production-grade SaaS starter built on LaunchBase. LaunchBase is
 - `packages/telemetry`: Sentry and Evlog instrumentation.
 - `packages/email`: React Email templates and exports.
 - `tooling/*` and `e2e/*`: shared tooling and Playwright tests.
+
+## v0.1 Architecture Guardrails
+
+- LaunchSaaS is the current product identity.
+- LaunchSaaS is built on LaunchBase.
+- LaunchBase keeps upstream Vazen attribution from `stack-found/vazen`; do not hide this lineage in docs, license notes, or upstream sync workflows.
+- UI must go through `@repo/ui`, Base UI, or app-local composition that does not bypass the shared UI boundary.
+- API route handlers must live outside locale route groups, under paths such as `apps/web/src/app/api/*`.
+- `apps/docs` is a first-class runnable docs app, not a Markdown appendix.
+- `apps/worker` owns future Trigger.dev tasks and queues.
+- Formatting and linting remain `oxfmt` and `oxlint`.
 
 ## Coding Rules
 
@@ -46,6 +58,23 @@ LaunchSaaS is a production-grade SaaS starter built on LaunchBase. LaunchBase is
 - `packages/db` owns schema and database access; do not duplicate database clients elsewhere.
 - `packages/auth` may depend on `@repo/db` and `@repo/redis`; apps consume it through exported entrypoints.
 - `packages/security`, `packages/analytics`, and `packages/telemetry` should remain integration packages, not app feature modules.
+
+## v0.1 Forbidden Technology Choices
+
+- Do not introduce Biome.
+- Do not introduce OpenTelemetry as a LaunchSaaS stack choice; existing transitive dependency graph entries from framework packages are not a reason to wire it into the app.
+- Do not introduce Mastra.
+- Do not introduce assistant-ui.
+- Do not directly import `@radix-ui/*` from app or business code.
+- Do not add raw shadcn components as business dependencies.
+
+## TASK Execution Rules
+
+- Each TASK may only implement its own documented scope.
+- Do not pre-implement later TASKs, even if placeholders or docs mention those future modules.
+- New apps and new packages must include a local `AGENTS.md` in the same TASK that creates them.
+- Before editing an app or package, read the nearest local `AGENTS.md` and relevant current code.
+- If a TASK conflicts with these rules or local package rules, stop and raise the conflict before editing.
 
 ## Git Workflow
 
@@ -97,6 +126,9 @@ LaunchSaaS is a production-grade SaaS starter built on LaunchBase. LaunchBase is
 - Do not casually rewrite architecture or move package ownership.
 - Do not hide that LaunchSaaS is built on LaunchBase and that LaunchBase is derived from `stack-found/vazen`.
 - Do not delete MIT license obligations or upstream copyright attribution.
+- Do not introduce Biome, OpenTelemetry, Mastra, assistant-ui, direct `@radix-ui/*` imports, or raw shadcn business dependencies.
+- Do not place API route handlers under `[locale]` or any localized route group.
+- Do not implement future v0.1 modules outside their TASK: billing, credits, Trigger.dev worker, API keys, user management, storage, or newsletter.
 - Do not run migrations, push, rebase, reset, or delete files without explicit approval.
 
 ## Validation Checklist

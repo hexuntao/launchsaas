@@ -2,19 +2,24 @@
 
 ## Responsibility
 
-`apps/docs` is the LaunchSaaS documentation site. It owns Fumadocs configuration, MDX content, docs metadata, docs navigation, and documentation-specific UI composition.
+`apps/docs` is the LaunchSaaS docs product and a first-class runnable app. It owns Fumadocs configuration, MDX content, docs metadata, docs navigation, localized docs structure, docs layout, and documentation-specific UI composition.
+
+Docs are part of the v0.1 product surface, not a Markdown appendix. Keep the app runnable, buildable, navigable, and ready for deployment.
 
 ## Allowed Changes
 
 - Documentation content under `content/docs`.
 - Docs app pages, layout, metadata, search, and shared layout options.
 - Fumadocs and Next.js docs app config.
+- Sidebar and docs grouping through `meta.json`, `meta.zh.json`, and localized content structure.
+- English and Simplified Chinese docs structure, including MDX frontmatter and mirrored navigation where the task requires it.
 - Static docs assets under `public`.
 
 ## Forbidden Changes
 
 - Do not document env keys that are not present in code.
 - Do not remove LaunchBase foundation notes or upstream `stack-found/vazen` attribution from sync or license documentation.
+- Do not describe LaunchSaaS as a direct MkSaaS copy; MkSaaS is only a product capability and docs-organization reference.
 - Do not put product app logic in the docs app.
 - Do not duplicate shared UI components from `packages/ui`.
 
@@ -23,6 +28,7 @@
 - May import `@repo/ui` and docs-local components.
 - Must not import `apps/web`.
 - Shared documentation helpers should stay local unless another app needs them.
+- Fumadocs source configuration, MDX collections, sidebar metadata, docs layout, docs search route, and docs-local components are owned by `apps/docs`.
 
 ## Common Commands
 

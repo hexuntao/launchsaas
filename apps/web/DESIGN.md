@@ -4,7 +4,7 @@
 
 LaunchSaaS uses an OpenAI Developers-inspired engineering minimalism, combined with Vercel's developer product clarity and Linear's refined workflow detail.
 
-The web app should feel like a developer infrastructure product: precise, calm, technical, production-ready, minimal but not empty, and built for engineers who will fork, deploy, and extend the repository.
+The web app is a SaaS starter product, not only a LaunchBase monorepo starter showcase. It should feel like a developer infrastructure product: precise, calm, technical, production-ready, minimal but not empty, and built for engineers who will fork, deploy, extend, and ship a paid SaaS.
 
 ## Visual Principles
 
@@ -63,6 +63,20 @@ Use semantic Tailwind classes first (`bg-background`, `text-foreground`, `border
 - Architecture section: show package/app boundaries through compact panels using mono names.
 - AI workflow section: show read, edit, review flow with explicit validation and agent boundary language.
 
+## v0.1 Page Boundaries
+
+Design work in v0.1 is limited to the product surfaces assigned by the active TASK:
+
+- Marketing pages: home, pricing, blog, changelog, legal, about, contact, and waitlist.
+- Auth pages: sign in, sign up, forgot password, and verify email.
+- Dashboard pages: dashboard home, settings, billing, credits, API keys, and admin users.
+- Billing UI: pricing, plan status, checkout entrypoints, and customer portal entrypoints when the billing TASK implements them.
+- Credits UI: balance, transactions, packages, and grant/consume status when the credits TASK implements them.
+- API key UI: create, list, revoke, and one-time reveal when the API keys TASK implements them.
+- Admin users UI: list, detail, status, role, and audit-related affordances when the user management TASK implements them.
+
+Do not design or implement future module behavior before its TASK. Placeholder UI must state only what exists or what is explicitly planned by the active TASK.
+
 ## Layout Rules
 
 - First viewport must show LaunchSaaS as the main signal, not only nav text.
@@ -86,6 +100,9 @@ Don't:
 - Do not use blue-purple SaaS gradients, orbs, bokeh, cartoons, stock imagery, or 3D objects.
 - Do not copy OpenAI, Vercel, or Linear brand marks, UI assets, or wording.
 - Do not hide required upstream attribution.
+- Do not introduce a new UI technology stack.
+- Do not directly import `@radix-ui/*` or add raw shadcn components as business dependencies.
+- Do not copy external brand assets.
 - Do not add new dependencies for purely visual changes.
 - Do not put product-specific LaunchSaaS sections into `packages/ui`.
 
