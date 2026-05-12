@@ -10,14 +10,18 @@ export const routesConfig = {
   },
   auth: {
     login: "/auth/login",
+    signIn: "/sign-in",
+    signUp: "/sign-up",
+    forgotPassword: "/forgot-password",
+    verifyEmail: "/verify-email",
     error: "/auth/error",
   },
   dashboard: "/dashboard",
-  settings: "/settings",
-  billing: "/billing",
-  credits: "/credits",
-  apiKeys: "/api-keys",
-  admin: "/admin",
+  settings: "/dashboard/settings",
+  billing: "/dashboard/billing",
+  credits: "/dashboard/credits",
+  apiKeys: "/dashboard/api-keys",
+  admin: "/dashboard/admin",
 } as const;
 
 export type RoutesConfig = typeof routesConfig;

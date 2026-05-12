@@ -4,6 +4,7 @@ import { websiteConfig } from "@repo/config";
 import { cn } from "@repo/ui/lib/utils";
 import { Providers } from "@/app/providers";
 import { fontsVariable } from "@repo/ui/fonts";
+import { Suspense } from "react";
 
 export const metadata: Metadata = {
   title: websiteConfig.name,
@@ -35,7 +36,9 @@ export default function RootLayout({
   return (
     <html lang="en" className={cn("antialiased", fontsVariable, "font-sans")}>
       <body>
-        <Providers>{children}</Providers>
+        <Suspense>
+          <Providers>{children}</Providers>
+        </Suspense>
       </body>
     </html>
   );
