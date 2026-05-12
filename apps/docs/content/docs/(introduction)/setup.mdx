@@ -1,6 +1,6 @@
 ---
 title: Project Setup
-description: Learn how to set up LaunchBase locally
+description: Learn how to set up LaunchSaaS locally
 icon: Rocket
 ---
 
@@ -31,9 +31,9 @@ Set the generated value as `BETTER_AUTH_SECRET` in local environment files. Do n
 Required for local web and database flows:
 
 ```txt
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchbase_db"
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchsaas_db"
 UPSTASH_REDIS_REST_URL="http://localhost:8079"
-UPSTASH_REDIS_REST_TOKEN="launchbase"
+UPSTASH_REDIS_REST_TOKEN="launchsaas"
 BETTER_AUTH_SECRET="replace-with-at-least-32-random-characters"
 ```
 
@@ -80,7 +80,7 @@ pnpm web:dev
 pnpm docs:dev
 ```
 
-The web app uses `web.launchbase.localhost`; docs use `docs.launchbase.localhost`.
+The web app uses `web.launchsaas.localhost`; docs use `docs.launchsaas.localhost`.
 
 ## Validate
 

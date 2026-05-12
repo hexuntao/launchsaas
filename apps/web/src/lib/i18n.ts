@@ -18,13 +18,13 @@ export function getLocalizedPath(locale: Locale, path: string) {
 export const dictionaries = {
   en: {
     metadata: {
-      description: "A production-ready monorepo starter for modern TypeScript products",
+      description: "Production-grade SaaS starter built on LaunchBase",
     },
     home: {
       nav: ["Docs", "Templates", "Packages", "GitHub"],
-      title: "Launch faster with a production-grade TypeScript monorepo.",
+      title: "LaunchSaaS",
       description:
-        "LaunchBase is a clean, AI-ready starter for building modern full-stack products with Turborepo, Next.js, Hono, PostgreSQL, and Vercel.",
+        "Production-grade SaaS starter built on LaunchBase, with a clear path toward auth, billing, credits, workers, docs, and deployment.",
       primaryCta: "Get Started",
       secondaryCta: "View on GitHub",
       github: "GitHub",
@@ -38,7 +38,7 @@ export const dictionaries = {
         command: "pnpm build",
         output: "web, docs, packages ready",
       },
-      featuresTitle: "Everything needed to start from a clean baseline.",
+      featuresTitle: "SaaS foundations without changing the stack.",
       featuresDescription:
         "The starter keeps infrastructure decisions explicit so a team or coding agent can move without guessing.",
       features: [
@@ -52,9 +52,9 @@ export const dictionaries = {
           "CI, dependency automation, telemetry, analytics, and security packages are included.",
         ],
       ],
-      architectureTitle: "A starter with visible boundaries.",
+      architectureTitle: "A SaaS starter with visible boundaries.",
       architectureDescription:
-        "LaunchBase favors small packages and explicit ownership over hidden framework magic.",
+        "LaunchSaaS favors small packages and explicit ownership over hidden framework magic.",
       architecture: [
         ["apps/web", "Primary product surface, routes, auth mounts, and RPC entrypoints."],
         ["apps/api", "API boundary prepared for services that need an independent runtime."],
@@ -66,7 +66,7 @@ export const dictionaries = {
       ],
       workflowTitle: "Built for AI-assisted engineering.",
       workflowDescription:
-        "LaunchBase gives coding agents the context they need: task contracts, package boundaries, review habits, and validation commands.",
+        "LaunchSaaS gives coding agents the context they need: task contracts, package boundaries, review habits, and validation commands.",
       workflow: [
         ["Read", "Agents start from AGENTS.md, DESIGN.md, package rules, and existing code."],
         ["Edit", "Changes stay small, typed, scoped to package ownership, and aligned with local patterns."],
@@ -76,7 +76,7 @@ export const dictionaries = {
     },
     login: {
       title: "Sign in",
-      description: "Continue with Google to access protected LaunchBase routes.",
+      description: "Continue with Google to access protected LaunchSaaS routes.",
       continueWithGoogle: "Continue with Google",
       redirecting: "Redirecting...",
       startError: "Unable to start Google sign in.",
@@ -88,13 +88,13 @@ export const dictionaries = {
   },
   zh: {
     metadata: {
-      description: "面向现代 TypeScript 产品的生产可用 monorepo 启动模板",
+      description: "基于 LaunchBase 的生产级 SaaS starter",
     },
     home: {
       nav: ["文档", "模板", "包", "GitHub"],
-      title: "用生产级 TypeScript monorepo 更快启动产品。",
+      title: "LaunchSaaS",
       description:
-        "LaunchBase 是一个整洁、AI-ready 的启动模板，用于基于 Turborepo、Next.js、Hono、PostgreSQL 和 Vercel 构建现代全栈产品。",
+        "基于 LaunchBase 的生产级 SaaS starter，为 auth、billing、credits、worker、docs 和部署能力保留清晰演进路径。",
       primaryCta: "开始使用",
       secondaryCta: "查看 GitHub",
       github: "GitHub",
@@ -108,8 +108,8 @@ export const dictionaries = {
         command: "pnpm build",
         output: "web、docs、packages 已就绪",
       },
-      featuresTitle: "从干净基线开始所需的一切。",
-      featuresDescription: "LaunchBase 把基础设施决策显式化，让团队和 coding agent 都不需要猜测。",
+      featuresTitle: "不改变技术栈的 SaaS 基础。",
+      featuresDescription: "LaunchSaaS 把基础设施决策显式化，让团队和 coding agent 都不需要猜测。",
       features: [
         ["Monorepo Ready", "Turborepo、pnpm workspaces、共享工具和清晰的包边界。"],
         ["Type-safe API", "oRPC 与 TanStack Query 串联出可预测的全栈契约。"],
@@ -119,7 +119,7 @@ export const dictionaries = {
         ["Production Workflow", "包含 CI、依赖自动化、telemetry、analytics 和 security 包。"],
       ],
       architectureTitle: "边界清晰的 starter。",
-      architectureDescription: "LaunchBase 优先使用小包和明确所有权，而不是隐藏在框架魔法里。",
+      architectureDescription: "LaunchSaaS 优先使用小包和明确所有权，而不是隐藏在框架魔法里。",
       architecture: [
         ["apps/web", "主产品界面、路由、auth 挂载和 RPC 入口。"],
         ["apps/api", "为需要独立运行时的服务预留 API 边界。"],
@@ -131,7 +131,7 @@ export const dictionaries = {
       ],
       workflowTitle: "为 AI 辅助工程而建。",
       workflowDescription:
-        "LaunchBase 为 coding agent 提供必要上下文：任务契约、包边界、审查习惯和验证命令。",
+        "LaunchSaaS 为 coding agent 提供必要上下文：任务契约、包边界、审查习惯和验证命令。",
       workflow: [
         ["Read", "Agent 从 AGENTS.md、DESIGN.md、包规则和现有代码开始。"],
         ["Edit", "改动保持小、类型安全、范围清晰，并符合本地模式。"],
@@ -141,7 +141,7 @@ export const dictionaries = {
     },
     login: {
       title: "登录",
-      description: "使用 Google 继续访问 LaunchBase 受保护路由。",
+      description: "使用 Google 继续访问 LaunchSaaS 受保护路由。",
       continueWithGoogle: "使用 Google 继续",
       redirecting: "正在跳转...",
       startError: "无法启动 Google 登录。",

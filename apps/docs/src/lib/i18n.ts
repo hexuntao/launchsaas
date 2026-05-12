@@ -47,7 +47,7 @@ export function getLocalizedPath(locale: Locale, path: string) {
 export const dictionaries = {
   en: {
     home: {
-      eyebrow: "LaunchBase Docs",
+      eyebrow: "LaunchSaaS Docs",
       title: "Build from a production-grade TypeScript monorepo.",
       description:
         "Read the contracts for setup, package boundaries, environment variables, AI coding workflow, and Vercel deployment.",
@@ -80,7 +80,7 @@ export const dictionaries = {
   },
   zh: {
     home: {
-      eyebrow: "LaunchBase 文档",
+      eyebrow: "LaunchSaaS 文档",
       title: "从生产级 TypeScript monorepo 开始构建。",
       description: "阅读 setup、package 边界、环境变量、AI 编码工作流和 Vercel 部署契约。",
       demo: "打开 Web App",

@@ -1,6 +1,6 @@
 # @repo/telemetry
 
-Sentry and Evlog integration for LaunchBase.
+Sentry and Evlog integration for LaunchSaaS.
 
 ## Purpose
 

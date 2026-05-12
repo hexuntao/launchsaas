@@ -1,6 +1,6 @@
 # @repo/redis
 
-Upstash Redis client, key prefixing, and rate limiting helpers for LaunchBase.
+Upstash Redis client, key prefixing, and rate limiting helpers for LaunchSaaS.
 
 ## Purpose
 

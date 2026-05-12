@@ -1,6 +1,6 @@
 ---
 title: AI 编码工作流
-description: 在 LaunchBase 中安全使用 Codex、Claude Code 和其他 AI coding agent。
+description: 在 LaunchSaaS 中安全使用 Codex、Claude Code 和其他 AI coding agent。
 icon: Bot
 ---
 
@@ -21,7 +21,7 @@ Agent 还应阅读计划修改的文件，以及定义现有模式的相邻测�
 - 根目录 `AGENTS.md` 定义仓库身份、package boundaries、安全规则、CI 要求、env 规则和上游署名要求。
 - App 级 `AGENTS.md` 定义该 app 拥有什么，以及禁止导入什么。
 - Package 级 `AGENTS.md` 定义 package 职责、禁止改动、依赖边界和聚焦验证命令。
-- `apps/web/DESIGN.md` 定义 LaunchBase 工程极简视觉系统，用于 UI 和资产工作。
+- `apps/web/DESIGN.md` 定义 LaunchSaaS 工程极简视觉系统，用于 UI 和资产工作。
 
 这些文件不是建议，而是人和 AI 修改代码时都应遵守的本地契约。
 
@@ -50,7 +50,7 @@ Agent 还应阅读计划修改的文件，以及定义现有模式的相邻测�
 - 不要提交 secrets、tokens、DSNs、API keys 或 `.env` 文件。
 - 不要绕过、删除或削弱 CI、lint、typecheck 或 build 检查。
 - 不要修改无关架构或 package ownership。
-- 不要隐藏 LaunchBase 派生自上游 `stack-found/vazen` 的事实。
+- 不要隐藏 LaunchSaaS 基于 LaunchBase，且 LaunchBase 派生自上游 `stack-found/vazen` 的事实。
 - 不要把 `apps/web/src/proxy.ts` 当成 admin 权限边界。
 
 ## Review 工作流
@@ -66,8 +66,8 @@ AI-assisted 任务交付时使用这个结构：
 ## Codex prompt 示例
 
 ```txt
-You are working in hexuntao/launchbase. Before editing, read root AGENTS.md,
+You are working in hexuntao/launchsaas. Before editing, read root AGENTS.md,
 the relevant app/package AGENTS.md, and nearby code. Make the smallest change
-that solves the task, preserve Vazen attribution, do not commit secrets, and
+that solves the task, preserve LaunchBase and Vazen attribution, do not commit secrets, and
 run pnpm lint, pnpm typecheck, and pnpm build before summarizing results.
 ```

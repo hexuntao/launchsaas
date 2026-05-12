@@ -4,7 +4,7 @@ description: Required and optional env keys grouped by the packages that read th
 icon: KeyRound
 ---
 
-LaunchBase documents only environment variables that are present in `.env.example` and current `env.ts` files. Keep real values in local or deployment environments. Never commit `.env` files, tokens, DSNs, or production URLs.
+LaunchSaaS documents only environment variables that are present in `.env.example` and current `env.ts` files. Keep real values in local or deployment environments. Never commit `.env` files, tokens, DSNs, or production URLs.
 
 ## Root and web app
 
@@ -14,7 +14,7 @@ Root `.env.example` and `apps/web/.env.example` currently mirror the same runtim
 | --- | --- | --- | --- |
 | `DATABASE_URL` | Required | `@repo/db` | PostgreSQL connection string. Local default points to Docker PostgreSQL. |
 | `UPSTASH_REDIS_REST_URL` | Required | `@repo/redis`, `@repo/db`, `@repo/auth` | Local default points to the Redis HTTP bridge. |
-| `UPSTASH_REDIS_REST_TOKEN` | Required | `@repo/redis`, `@repo/db`, `@repo/auth` | Local default is `launchbase`. Use a real Upstash token in production. |
+| `UPSTASH_REDIS_REST_TOKEN` | Required | `@repo/redis`, `@repo/db`, `@repo/auth` | Local default is `launchsaas`. Use a real Upstash token in production. |
 | `BETTER_AUTH_SECRET` | Required | `@repo/auth` | Minimum 32 characters. Generate a unique value per environment. |
 | `GOOGLE_CLIENT_ID` | Optional | `@repo/auth` | Enables Google OAuth only when paired with `GOOGLE_CLIENT_SECRET`. |
 | `GOOGLE_CLIENT_SECRET` | Optional | `@repo/auth` | Keep empty when Google sign-in is disabled. |
@@ -43,9 +43,9 @@ Package-level `.env.example` files document each package's local responsibility:
 ## Local defaults
 
 ```txt
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchbase_db"
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchsaas_db"
 UPSTASH_REDIS_REST_URL="http://localhost:8079"
-UPSTASH_REDIS_REST_TOKEN="launchbase"
+UPSTASH_REDIS_REST_TOKEN="launchsaas"
 BETTER_AUTH_SECRET="replace-with-at-least-32-random-characters"
 ```
 

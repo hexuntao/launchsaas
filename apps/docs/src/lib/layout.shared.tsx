@@ -24,11 +24,11 @@ export function baseOptions(locale: Locale = "en", options: BaseOptions = {}): B
       url: getLocalizedPath(locale, "/"),
       title: (
         <div className="flex items-center gap-2">
-          <img src="/images/icon.svg" alt="LaunchBase" className="h-7 w-auto dark:invert" />
-          <span className="text-lg font-semibold tracking-normal">LaunchBase</span>
+          <img src="/images/icon.svg" alt="LaunchSaaS" className="h-7 w-auto dark:invert" />
+          <span className="text-lg font-semibold tracking-normal">LaunchSaaS</span>
         </div>
       ),
     },
-    githubUrl: useDocsSidebarToolbar ? undefined : "https://github.com/hexuntao/launchbase",
+    githubUrl: useDocsSidebarToolbar ? undefined : "https://github.com/hexuntao/launchsaas",
   };
 }

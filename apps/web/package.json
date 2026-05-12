@@ -42,7 +42,7 @@
     "typescript": "catalog:"
   },
   "portless": {
-    "name": "web.launchbase",
+    "name": "web.launchsaas",
     "script": "dev:app"
   }
 }

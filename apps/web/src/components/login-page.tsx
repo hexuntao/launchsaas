@@ -43,7 +43,7 @@ function LoginContent({ locale }: { locale: Locale }) {
       <div className="w-full max-w-sm space-y-6">
         <div className="space-y-2 text-center">
           <Link href={getLocalizedPath(locale, "/") as Route} className="font-asul text-3xl font-medium">
-            LaunchBase
+            LaunchSaaS
           </Link>
           <h1 className="text-lg font-medium">{dictionary.login.title}</h1>
           <p className="text-muted-foreground text-sm">{dictionary.login.description}</p>

@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   typedRoutes: true,
   transpilePackages: ["@repo/ui"],
-  allowedDevOrigins: ["web.launchbase.localhost", "*.web.launchbase.localhost"],
+  allowedDevOrigins: ["web.launchsaas.localhost", "*.web.launchsaas.localhost"],
 };
 const NextApp = () => {
   const plugins = [withSentry];

@@ -1,8 +1,8 @@
-# LaunchBase Web Design Guide
+# LaunchSaaS Web Design Guide
 
 ## Design Direction
 
-LaunchBase uses an OpenAI Developers-inspired engineering minimalism, combined with Vercel's developer product clarity and Linear's refined workflow detail.
+LaunchSaaS uses an OpenAI Developers-inspired engineering minimalism, combined with Vercel's developer product clarity and Linear's refined workflow detail.
 
 The web app should feel like a developer infrastructure product: precise, calm, technical, production-ready, minimal but not empty, and built for engineers who will fork, deploy, and extend the repository.
 
@@ -65,7 +65,7 @@ Use semantic Tailwind classes first (`bg-background`, `text-foreground`, `border
 
 ## Layout Rules
 
-- First viewport must show LaunchBase as the main signal, not only nav text.
+- First viewport must show LaunchSaaS as the main signal, not only nav text.
 - Keep the next section slightly visible on common laptop viewports when possible.
 - Use full-width sections with constrained inner content.
 - Use neutral bands to separate major ideas; avoid large colored backgrounds.
@@ -79,7 +79,7 @@ Do:
 - Show monorepo files, terminal commands, package boundaries, deployment checks, and AI coding rules.
 - Use compact panels, thin borders, precise spacing, and practical copy.
 - Keep README, `github.svg`, logo, homepage, and docs banner visually aligned.
-- Preserve upstream `stack-found/vazen` attribution in license, NOTICE, docs, and sync workflow sections.
+- Preserve LaunchBase foundation notes and upstream `stack-found/vazen` attribution in license, NOTICE, docs, and sync workflow sections.
 
 Don't:
 
@@ -87,12 +87,12 @@ Don't:
 - Do not copy OpenAI, Vercel, or Linear brand marks, UI assets, or wording.
 - Do not hide required upstream attribution.
 - Do not add new dependencies for purely visual changes.
-- Do not put product-specific LaunchBase sections into `packages/ui`.
+- Do not put product-specific LaunchSaaS sections into `packages/ui`.
 
 ## SVG And Screenshot Asset Rules
 
 - `github.svg` should use English text by default for GitHub and social compatibility.
-- SVGs must spell `LaunchBase` exactly. Never use `Lauch`, `Lunch`, or old product names in visible brand assets.
+- SVGs must spell `LaunchSaaS` exactly. Never use `Lauch`, `Lunch`, or old product names in visible brand assets.
 - Keep SVG colors neutral: white, near-black, and light gray. Avoid high-saturation accent fills.
 - Prefer abstract module, foundation, grid, or package-system marks. Avoid near-copies of OpenAI swirl, Vercel triangle, or Linear logo geometry.
 - SVG text should use broad fallbacks: `Geist, Inter, ui-sans-serif, system-ui`.

@@ -22,7 +22,7 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
   if (!isLocale(lang) || lang === "en") notFound();
 
   return {
-    title: "LaunchBase",
+    title: "LaunchSaaS",
     description: getDictionary(lang).metadata.description,
     alternates: {
       canonical: `/${lang}`,

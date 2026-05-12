@@ -1,6 +1,6 @@
 # @repo/email
 
-React Email templates and rendering utilities for LaunchBase.
+React Email templates and rendering utilities for LaunchSaaS.
 
 ## Purpose
 

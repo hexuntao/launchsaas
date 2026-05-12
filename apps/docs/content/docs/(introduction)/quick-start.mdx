@@ -1,6 +1,6 @@
 ---
 title: Quick Start
-description: Install LaunchBase, configure local services, run apps, and validate the workspace.
+description: Install LaunchSaaS, configure local services, run apps, and validate the workspace.
 icon: Rocket
 ---
 
@@ -54,7 +54,7 @@ Run the docs app:
 pnpm docs:dev
 ```
 
-The dev scripts use `portless`. The default local hostnames are `web.launchbase.localhost` and `docs.launchbase.localhost`.
+The dev scripts use `portless`. The default local hostnames are `web.launchsaas.localhost` and `docs.launchsaas.localhost`.
 
 ## Build and validate
 
@@ -83,5 +83,5 @@ pnpm web:build
 - `BETTER_AUTH_SECRET` must be at least 32 characters.
 - `DATABASE_URL` must point to the local PostgreSQL container or a reachable PostgreSQL database.
 - `UPSTASH_REDIS_REST_URL` and `UPSTASH_REDIS_REST_TOKEN` are required because Redis env validation is shared by auth and database packages.
-- If `web.launchbase.localhost` or `docs.launchbase.localhost` does not resolve in your browser, use the local port printed by the dev server.
+- If `web.launchsaas.localhost` or `docs.launchsaas.localhost` does not resolve in your browser, use the local port printed by the dev server.
 - If a build fails after changing MDX navigation, run `pnpm --filter docs typecheck` to regenerate Fumadocs source files and Next.js typegen.

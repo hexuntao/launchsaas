@@ -1,6 +1,6 @@
 # @repo/ui
 
-Shared UI primitives, styles, hooks, utilities, and font exports for LaunchBase.
+Shared UI primitives, styles, hooks, utilities, and font exports for LaunchSaaS.
 
 ## Purpose
 
@@ -17,7 +17,7 @@ This package owns presentation-focused building blocks and shared design tokens.
 ## Boundaries
 
 - Do not import auth, db, rpc, telemetry, security, analytics, or app code.
-- Do not put LaunchBase product page content in shared components.
+- Do not put LaunchSaaS product page content in shared components.
 - Do not add external brand assets or heavy visual assets.
 - Do not rename font assets unless every import and public export is updated deliberately.
 

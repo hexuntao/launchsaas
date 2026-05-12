@@ -1,8 +1,8 @@
-# LaunchBase Agent Guidelines
+# LaunchSaaS Agent Guidelines
 
 ## Project Identity
 
-LaunchBase is a production-ready monorepo starter for modern TypeScript full-stack products. It is derived from upstream [`stack-found/vazen`](https://github.com/stack-found/vazen); keep that attribution visible in docs, license notes, and upstream sync workflows.
+LaunchSaaS is a production-grade SaaS starter built on LaunchBase. LaunchBase is derived from upstream [`stack-found/vazen`](https://github.com/stack-found/vazen); keep both LaunchBase foundation and Vazen attribution visible in docs, license notes, and upstream sync workflows.
 
 ## Tech Stack
 
@@ -50,7 +50,7 @@ LaunchBase is a production-ready monorepo starter for modern TypeScript full-sta
 ## Git Workflow
 
 - `main` is the stable branch and must stay deployable.
-- Use `upstream-sync` for synchronizing changes from `stack-found/vazen`.
+- Use `upstream-sync` for synchronizing reviewed changes from LaunchBase and its upstream `stack-found/vazen` lineage.
 - Keep commits small and logical.
 - Use Conventional Commits, for example `fix(auth): handle expired token`.
 - Do not push directly to `main`.
@@ -87,7 +87,7 @@ LaunchBase is a production-ready monorepo starter for modern TypeScript full-sta
 - Check local `AGENTS.md` files before modifying an app or package.
 - Follow existing patterns for exports, env validation, config, styling, and tests.
 - Do not invent env keys, package names, routes, or deployment assumptions.
-- Preserve upstream Vazen attribution while making LaunchBase the current project identity.
+- Preserve LaunchBase foundation notes and upstream Vazen attribution while making LaunchSaaS the current project identity.
 - If a request conflicts with this file or local package rules, raise the conflict before editing.
 
 ## Forbidden Actions
@@ -95,7 +95,7 @@ LaunchBase is a production-ready monorepo starter for modern TypeScript full-sta
 - Do not commit `.env`, tokens, secrets, or real production values.
 - Do not bypass, remove, or weaken CI.
 - Do not casually rewrite architecture or move package ownership.
-- Do not hide that LaunchBase is derived from `stack-found/vazen`.
+- Do not hide that LaunchSaaS is built on LaunchBase and that LaunchBase is derived from `stack-found/vazen`.
 - Do not delete MIT license obligations or upstream copyright attribution.
 - Do not run migrations, push, rebase, reset, or delete files without explicit approval.
 

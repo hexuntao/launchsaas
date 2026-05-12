@@ -14,14 +14,14 @@ function isProduction() {
 const googleEnabled = Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET);
 
 export const auth = betterAuth({
-  appName: "LaunchBase",
+  appName: "LaunchSaaS",
   secret: env.BETTER_AUTH_SECRET,
   baseURL: {
     allowedHosts: [
       "localhost:3000", // Local Host
-      "web.launchbase.localhost", // Local development (using portless)
+      "web.launchsaas.localhost", // Local development (using portless)
       "*.vercel.app", // Preview (Vercel)
-      "web.launchbase.dev", // Production
+      "web.launchsaas.dev", // Production
     ],
   },
 
@@ -62,7 +62,7 @@ export const auth = betterAuth({
   plugins: [dash(), admin()],
 
   advanced: {
-    cookiePrefix: "launchbase",
+    cookiePrefix: "launchsaas",
     useSecureCookies: isProduction(),
     ipAddress: {
       ipAddressHeaders: ["cf-connecting-ip", "x-forwarded-for"],

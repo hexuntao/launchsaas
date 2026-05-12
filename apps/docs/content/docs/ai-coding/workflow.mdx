@@ -1,6 +1,6 @@
 ---
 title: AI Coding Workflow
-description: Use Codex, Claude Code, and other AI coding agents safely in LaunchBase.
+description: Use Codex, Claude Code, and other AI coding agents safely in LaunchSaaS.
 icon: Bot
 ---
 
@@ -21,7 +21,7 @@ The agent should also read the files it plans to edit and nearby tests or docs t
 - Root `AGENTS.md` defines repository identity, package boundaries, security rules, CI requirements, env rules, and upstream attribution requirements.
 - App-level `AGENTS.md` files define what the app owns and what it must not import.
 - Package-level `AGENTS.md` files define package responsibility, forbidden changes, dependency boundaries, and focused validation commands.
-- `apps/web/DESIGN.md` defines the LaunchBase engineering minimalism visual system for UI and asset work.
+- `apps/web/DESIGN.md` defines the LaunchSaaS engineering minimalism visual system for UI and asset work.
 
 These files are not suggestions. They are local contracts that should guide both human and AI edits.
 
@@ -50,7 +50,7 @@ When the requested change crosses a boundary, document the reason and update the
 - Do not commit secrets, tokens, DSNs, API keys, or `.env` files.
 - Do not bypass, remove, or weaken CI, lint, typecheck, or build checks.
 - Do not change unrelated architecture or package ownership.
-- Do not hide that LaunchBase is derived from upstream `stack-found/vazen`.
+- Do not hide that LaunchSaaS is built on LaunchBase, and that LaunchBase is derived from upstream `stack-found/vazen`.
 - Do not treat `apps/web/src/proxy.ts` as an admin authorization boundary.
 
 ## Review workflow
@@ -66,8 +66,8 @@ Use this handoff shape for AI-assisted tasks:
 ## Codex prompt example
 
 ```txt
-You are working in hexuntao/launchbase. Before editing, read root AGENTS.md,
+You are working in hexuntao/launchsaas. Before editing, read root AGENTS.md,
 the relevant app/package AGENTS.md, and nearby code. Make the smallest change
-that solves the task, preserve Vazen attribution, do not commit secrets, and
+that solves the task, preserve LaunchBase and Vazen attribution, do not commit secrets, and
 run pnpm lint, pnpm typecheck, and pnpm build before summarizing results.
 ```

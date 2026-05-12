@@ -1,6 +1,6 @@
 # @repo/db
 
-Database schema, PostgreSQL client, and Drizzle configuration for LaunchBase.
+Database schema, PostgreSQL client, and Drizzle configuration for LaunchSaaS.
 
 ## Purpose
 

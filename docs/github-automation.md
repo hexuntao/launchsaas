@@ -1,10 +1,10 @@
 # GitHub Automation
 
-LaunchBase is an independent repository owned by `hexuntao`. Its initial codebase comes from `stack-found/vazen`, which is kept as the `vazen` remote so upstream changes can be reviewed and synchronized without making LaunchBase a GitHub fork.
+LaunchSaaS is an independent repository owned by `hexuntao`. Its initial codebase is built on LaunchBase, and LaunchBase itself comes from `stack-found/vazen`. Keep both sources visible so upstream changes can be reviewed without making LaunchSaaS a GitHub fork.
 
-## Relationship to Vazen
+## Relationship to LaunchBase and Vazen
 
-LaunchBase tracks Vazen as an upstream source, but it is not a fork repository. This keeps LaunchBase free to evolve into a production-ready monorepo starter while still making it possible to pull improvements from Vazen.
+LaunchSaaS tracks LaunchBase as the immediate foundation. Vazen remains the historical upstream source through LaunchBase. This keeps LaunchSaaS free to evolve into a SaaS starter while still making it possible to review improvements from both layers.
 
 The local remotes should look like this:
 
@@ -12,16 +12,16 @@ The local remotes should look like this:
 git remote -v
 ```
 
-`origin` points to `hexuntao/launchbase`, and `vazen` points to `stack-found/vazen`.
+`origin` points to `hexuntao/launchsaas`. If upstream remotes are configured, `launchbase` should point to the LaunchBase source repository and `vazen` should point to `stack-found/vazen`.
 
-## Syncing Vazen Updates
+## Syncing Upstream Updates
 
 Use the `upstream-sync` branch for upstream integration work:
 
 ```sh
 git checkout upstream-sync
-git fetch vazen
-git merge vazen/main
+git fetch launchbase
+git merge launchbase/main
 pnpm install --frozen-lockfile
 pnpm lint
 pnpm typecheck

@@ -8,11 +8,10 @@ import { i18nUI } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: {
-    template: "%s | LaunchBase Docs",
-    default: "LaunchBase Docs",
+    template: "%s | LaunchSaaS Docs",
+    default: "LaunchSaaS Docs",
   },
-  description:
-    "Developer documentation for LaunchBase, a production-grade TypeScript monorepo starter for modern full-stack products.",
+  description: "Developer documentation for LaunchSaaS, a production-grade SaaS starter built on LaunchBase.",
   icons: {
     icon: [
       {
@@ -27,7 +26,7 @@ export const metadata: Metadata = {
       },
     ],
   },
-  metadataBase: new URL("https://launchbase.dev"),
+  metadataBase: new URL("https://launchsaas.dev"),
 };
 
 export const viewport: Viewport = {

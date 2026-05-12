@@ -1,6 +1,6 @@
 ---
 title: 快速开始
-description: 安装 LaunchBase、配置本地服务、运行应用并验证 workspace。
+description: 安装 LaunchSaaS、配置本地服务、运行应用并验证 workspace。
 icon: Rocket
 ---
 
@@ -54,7 +54,7 @@ pnpm web:dev
 pnpm docs:dev
 ```
 
-开发脚本使用 `portless`。默认本地域名为 `web.launchbase.localhost` 和 `docs.launchbase.localhost`。
+开发脚本使用 `portless`。默认本地域名为 `web.launchsaas.localhost` 和 `docs.launchsaas.localhost`。
 
 ## 构建和验证
 
@@ -83,5 +83,5 @@ pnpm web:build
 - `BETTER_AUTH_SECRET` 至少需要 32 个字符。
 - `DATABASE_URL` 必须指向本地 PostgreSQL 容器或可访问的 PostgreSQL 数据库。
 - `UPSTASH_REDIS_REST_URL` 和 `UPSTASH_REDIS_REST_TOKEN` 是必填项，因为 Redis env 校验被 auth 和 database packages 共享使用。
-- 如果浏览器无法解析 `web.launchbase.localhost` 或 `docs.launchbase.localhost`，使用 dev server 输出的本地端口访问。
+- 如果浏览器无法解析 `web.launchsaas.localhost` 或 `docs.launchsaas.localhost`，使用 dev server 输出的本地端口访问。
 - 如果修改 MDX 导航后构建失败，先运行 `pnpm --filter docs typecheck` 重新生成 Fumadocs source files 和 Next.js typegen。

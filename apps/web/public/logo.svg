@@ -1,5 +1,5 @@
-<svg width="194" height="40" viewBox="0 0 194 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="launchbase-logo-title">
-  <title id="launchbase-logo-title">LaunchBase</title>
+<svg width="194" height="40" viewBox="0 0 194 40" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="launchsaas-logo-title">
+  <title id="launchsaas-logo-title">LaunchSaaS</title>
   <rect x="1" y="1" width="38" height="38" rx="9" fill="currentColor" fill-opacity="0.04" stroke="currentColor" stroke-opacity="0.18" stroke-width="1.5"/>
   <path d="M11 27.5H29" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
   <path d="M11 20H29" stroke="currentColor" stroke-opacity="0.42" stroke-width="1.5" stroke-linecap="round"/>
@@ -8,5 +8,5 @@
   <rect x="21" y="12" width="7" height="7" rx="2" fill="currentColor" fill-opacity="0.34"/>
   <rect x="12" y="21" width="7" height="7" rx="2" fill="currentColor" fill-opacity="0.34"/>
   <rect x="21" y="21" width="7" height="7" rx="2" fill="currentColor"/>
-  <text x="52" y="26.5" fill="currentColor" font-family="Geist, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="640" letter-spacing="0">LaunchBase</text>
+  <text x="52" y="26.5" fill="currentColor" font-family="Geist, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="640" letter-spacing="0">LaunchSaaS</text>
 </svg>

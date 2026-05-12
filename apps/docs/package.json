@@ -34,7 +34,7 @@
     "typescript": "catalog:"
   },
   "portless": {
-    "name": "docs.launchbase",
+    "name": "docs.launchsaas",
     "script": "dev:docs"
   }
 }

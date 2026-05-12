@@ -1,14 +1,14 @@
 ---
 title: Project Structure
-description: The current LaunchBase app, package, tooling, and documentation layout.
+description: The current LaunchSaaS app, package, tooling, and documentation layout.
 icon: FolderTree
 ---
 
-LaunchBase is a pnpm workspace orchestrated by Turborepo. Apps own deployable surfaces. Packages own reusable runtime, UI, data, and tooling contracts.
+LaunchSaaS is a pnpm workspace orchestrated by Turborepo. Apps own deployable surfaces. Packages own reusable runtime, UI, data, and tooling contracts.
 
 ## Apps
 
-- `apps/web`: primary Next.js product app with auth routes, RPC route handlers, admin pages, analytics, telemetry, and the public LaunchBase homepage.
+- `apps/web`: primary Next.js product app with auth routes, RPC route handlers, admin pages, analytics, telemetry, and the public LaunchSaaS homepage.
 - `apps/docs`: Fumadocs documentation site with English and Simplified Chinese content under `content/docs`.
 
 There is no `apps/api` directory in the current repository. API behavior is exposed through `apps/web` route handlers and shared `@repo/rpc` package contracts.

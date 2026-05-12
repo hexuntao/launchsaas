@@ -1,6 +1,6 @@
 # @repo/rpc
 
-oRPC context, procedures, and router exports for LaunchBase.
+oRPC context, procedures, and router exports for LaunchSaaS.
 
 ## Purpose
 

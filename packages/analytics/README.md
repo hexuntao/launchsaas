@@ -1,6 +1,6 @@
 # @repo/analytics
 
-Browser analytics integration for LaunchBase.
+Browser analytics integration for LaunchSaaS.
 
 ## Purpose
 

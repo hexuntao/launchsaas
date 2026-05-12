@@ -65,7 +65,7 @@ export default function HomePage({ locale = "en" }: { locale?: Locale }) {
                 <Icons.LinkSquare />
               </a>
               <a
-                href="https://launchbase-web.vercel.app"
+                href="https://launchsaas-web.vercel.app"
                 target="_blank"
                 rel="noreferrer"
                 className="border-border text-foreground hover:bg-muted inline-flex cursor-pointer items-center justify-center gap-2 rounded-full border px-4 py-2.5 text-sm font-medium transition-colors"
@@ -82,7 +82,7 @@ export default function HomePage({ locale = "en" }: { locale?: Locale }) {
             className="border-border bg-card shadow-soft overflow-hidden rounded-2xl border"
           >
             <div className="border-border-subtle bg-card-subtle flex items-center justify-between border-b px-4 py-3">
-              <span className="text-muted-foreground text-xs font-medium">launchbase/docs</span>
+              <span className="text-muted-foreground text-xs font-medium">launchsaas/docs</span>
               <span className="border-border bg-background rounded-full border px-2.5 py-1 text-xs">
                 ready
               </span>

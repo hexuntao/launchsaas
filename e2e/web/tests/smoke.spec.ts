@@ -4,22 +4,18 @@ test.describe("web smoke", () => {
   test("renders the landing page", async ({ page }) => {
     await page.goto("/");
 
-    await expect(page).toHaveTitle(/LaunchBase/);
-    await expect(page.getByRole("heading", { name: "LaunchBase" })).toBeVisible();
-    await expect(
-      page.getByText("A production-ready monorepo starter for shipping modern TypeScript products.")
-    ).toBeVisible();
-    await expect(page.getByRole("button", { name: "Button" })).toBeVisible();
-    await expect(page.getByText("API Health :")).toBeVisible();
+    await expect(page).toHaveTitle(/LaunchSaaS/);
+    await expect(page.getByRole("heading", { name: "LaunchSaaS" })).toBeVisible();
+    await expect(page.getByText("Production-grade SaaS starter built on LaunchBase")).toBeVisible();
+    await expect(page.getByRole("link", { name: "Get Started" })).toBeVisible();
   });
 
   test("renders the localized landing page", async ({ page }) => {
     await page.goto("/zh");
 
-    await expect(page.getByRole("heading", { name: "LaunchBase" })).toBeVisible();
-    await expect(page.getByText("面向现代 TypeScript 产品交付的生产可用 monorepo 启动模板。")).toBeVisible();
-    await expect(page.getByRole("button", { name: "按钮" })).toBeVisible();
-    await expect(page.getByText("API 状态：")).toBeVisible();
+    await expect(page.getByRole("heading", { name: "LaunchSaaS" })).toBeVisible();
+    await expect(page.getByText("基于 LaunchBase 的生产级 SaaS starter")).toBeVisible();
+    await expect(page.getByRole("link", { name: "开始使用" })).toBeVisible();
   });
 
   test("renders the login page", async ({ page }) => {

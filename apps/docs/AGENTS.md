@@ -2,7 +2,7 @@
 
 ## Responsibility
 
-`apps/docs` is the LaunchBase documentation site. It owns Fumadocs configuration, MDX content, docs metadata, docs navigation, and documentation-specific UI composition.
+`apps/docs` is the LaunchSaaS documentation site. It owns Fumadocs configuration, MDX content, docs metadata, docs navigation, and documentation-specific UI composition.
 
 ## Allowed Changes
 
@@ -14,7 +14,7 @@
 ## Forbidden Changes
 
 - Do not document env keys that are not present in code.
-- Do not remove upstream `stack-found/vazen` attribution from sync or license documentation.
+- Do not remove LaunchBase foundation notes or upstream `stack-found/vazen` attribution from sync or license documentation.
 - Do not put product app logic in the docs app.
 - Do not duplicate shared UI components from `packages/ui`.
 

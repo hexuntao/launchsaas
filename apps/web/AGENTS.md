@@ -2,7 +2,7 @@
 
 ## Responsibility
 
-`apps/web` is the primary LaunchBase product app. It owns user-facing routes, app metadata, auth route mounting, RPC route mounting, Sentry instrumentation, and the browser entrypoints that compose shared packages.
+`apps/web` is the primary LaunchSaaS product app. It owns user-facing routes, app metadata, auth route mounting, RPC route mounting, Sentry instrumentation, and the browser entrypoints that compose shared packages.
 
 ## Allowed Changes
 

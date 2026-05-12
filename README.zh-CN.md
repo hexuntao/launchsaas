@@ -1,10 +1,10 @@
-# LaunchBase
+# LaunchSaaS
 
-[![LaunchBase](./github.svg)](https://github.com/hexuntao/launchbase)
+[![LaunchSaaS](./github.svg)](https://github.com/hexuntao/launchsaas)
 
-LaunchBase 是一个生产级 TypeScript monorepo 启动模板，用于构建现代全栈产品。它提供清晰的包边界、类型安全 API、数据库基础、部署准备和 AI 编码规则。
+LaunchSaaS 是一个基于 LaunchBase 的生产级 SaaS starter。它保留 LaunchBase 的 monorepo、包边界、Next.js 应用、共享 `@repo/*` 包和 oxfmt/oxlint 工作流，并将产品方向调整为完整的 SaaS v0.1 基础。
 
-- Demo: [launchbase-web.vercel.app](https://launchbase-web.vercel.app)
+- Web 应用：[`apps/web`](./apps/web)
 - 文档：[`apps/docs/content/docs`](./apps/docs/content/docs) 和 [`apps/docs/README.md`](./apps/docs/README.md)
 - 英文 README：[README.md](./README.md)
 
@@ -68,7 +68,7 @@ pnpm docker:up
 pnpm web:dev
 ```
 
-Web 应用使用 portless，并配置为 `web.launchbase.localhost`。Docs 应用配置为 `docs.launchbase.localhost`。
+Web 应用使用 portless，并配置为 `web.launchsaas.localhost`。Docs 应用配置为 `docs.launchsaas.localhost`。
 
 ## Development Commands
 
@@ -92,7 +92,7 @@ pnpm --filter @e2e/web exec playwright install chromium
 
 ## AI Coding Workflow
 
-LaunchBase 面向 Codex、Claude Code 和其他需要在编辑前读取明确项目规则的 coding agent。
+LaunchSaaS 面向 Codex、Claude Code 和其他需要在编辑前读取明确项目规则的 coding agent。
 
 - 修改共享行为前先读根目录 `AGENTS.md`。
 - 编辑某个 app 或 package 前先读对应目录下的 `AGENTS.md`。
@@ -120,9 +120,9 @@ pnpm build
 本地 web 和 database 开发所需：
 
 ```env
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchbase_db"
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchsaas_db"
 UPSTASH_REDIS_REST_URL="http://localhost:8079"
-UPSTASH_REDIS_REST_TOKEN="launchbase"
+UPSTASH_REDIS_REST_TOKEN="launchsaas"
 BETTER_AUTH_SECRET="replace-with-at-least-32-random-characters"
 ```
 
@@ -178,29 +178,29 @@ pnpm build
 
 ## Upstream Sync
 
-LaunchBase 派生自 [`stack-found/vazen`](https://github.com/stack-found/vazen)。请在文档、许可说明和上游同步流程中保留该署名。
+LaunchSaaS 基于 LaunchBase，LaunchBase 保留了上游 [`stack-found/vazen`](https://github.com/stack-found/vazen) 的 MIT 署名。请在文档、许可说明和上游同步流程中保留这层来源关系。
 
 使用专用 `upstream-sync` 分支进行上游更新：
 
 ```bash
 git checkout -b upstream-sync
-git fetch vazen
-git merge vazen/main
+git fetch launchbase
+git merge launchbase/main
 pnpm install --frozen-lockfile
 pnpm lint
 pnpm typecheck
 pnpm build
 ```
 
-解决冲突时，保留 LaunchBase 的产品化工作，并明确审查上游 Vazen 变更。
+解决冲突时，保留 LaunchSaaS 产品化工作，并明确审查 LaunchBase 上游变更。
 
 ## License
 
-LaunchBase 采用 MIT License。详见 [LICENSE](LICENSE)。
+LaunchSaaS 采用 MIT License。详见 [LICENSE](LICENSE)。
 
-本仓库保留来自 Vazen 的上游 MIT 许可义务。署名详情见 [NOTICE.md](NOTICE.md)。
+本仓库基于 LaunchBase，并保留来自 Vazen 的上游 MIT 许可义务。署名详情见 [NOTICE.md](NOTICE.md)。
 
 ## Credits
 
-- 上游项目：[`stack-found/vazen`](https://github.com/stack-found/vazen)
-- LaunchBase 产品化：`hexuntao/launchbase`
+- 基础工程：LaunchBase
+- LaunchBase 上游项目：[`stack-found/vazen`](https://github.com/stack-found/vazen)

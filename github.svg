@@ -1,6 +1,6 @@
-<svg width="1660" height="520" viewBox="0 0 1660 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="launchbase-github-title launchbase-github-desc">
-  <title id="launchbase-github-title">LaunchBase</title>
-  <desc id="launchbase-github-desc">LaunchBase production-grade TypeScript monorepo starter banner</desc>
+<svg width="1660" height="520" viewBox="0 0 1660 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="launchsaas-github-title launchsaas-github-desc">
+  <title id="launchsaas-github-title">LaunchSaaS</title>
+  <desc id="launchsaas-github-desc">LaunchSaaS production-grade TypeScript monorepo starter banner</desc>
   <rect width="1660" height="520" rx="30" fill="#FFFFFF"/>
   <rect x="1" y="1" width="1658" height="518" rx="29" stroke="#0D0D0D" stroke-opacity="0.08" stroke-width="2"/>
   <path d="M0 104H1660M0 416H1660" stroke="#0D0D0D" stroke-opacity="0.05"/>
@@ -20,7 +20,7 @@
     <rect x="38" y="23" width="11" height="11" rx="3" fill="white" fill-opacity="0.38"/>
     <rect x="23" y="38" width="11" height="11" rx="3" fill="white" fill-opacity="0.38"/>
     <rect x="38" y="38" width="11" height="11" rx="3" fill="white"/>
-    <text x="0" y="142" fill="#0D0D0D" font-family="Geist, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="78" font-weight="660" letter-spacing="0">LaunchBase</text>
+    <text x="0" y="142" fill="#0D0D0D" font-family="Geist, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="78" font-weight="660" letter-spacing="0">LaunchSaaS</text>
     <text x="2" y="196" fill="#666666" font-family="Geist, Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="30" font-weight="430" letter-spacing="0">Production-grade TypeScript monorepo starter</text>
     <g transform="translate(2 236)">
       <rect width="116" height="38" rx="19" fill="#0D0D0D"/>

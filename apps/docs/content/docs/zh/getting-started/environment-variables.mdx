@@ -4,7 +4,7 @@ description: 按读取它们的 package 说明必填和可选 env keys。
 icon: KeyRound
 ---
 
-LaunchBase 只记录 `.env.example` 和当前 `env.ts` 文件中存在的环境变量。真实值应保存在本地或部署环境中。不要提交 `.env` 文件、tokens、DSNs 或生产 URL。
+LaunchSaaS 只记录 `.env.example` 和当前 `env.ts` 文件中存在的环境变量。真实值应保存在本地或部署环境中。不要提交 `.env` 文件、tokens、DSNs 或生产 URL。
 
 ## 根目录与 web app
 
@@ -14,7 +14,7 @@ LaunchBase 只记录 `.env.example` 和当前 `env.ts` 文件中存在的环境�
 | --- | --- | --- | --- |
 | `DATABASE_URL` | 必填 | `@repo/db` | PostgreSQL 连接字符串。本地默认指向 Docker PostgreSQL。 |
 | `UPSTASH_REDIS_REST_URL` | 必填 | `@repo/redis`、`@repo/db`、`@repo/auth` | 本地默认指向 Redis HTTP bridge。 |
-| `UPSTASH_REDIS_REST_TOKEN` | 必填 | `@repo/redis`、`@repo/db`、`@repo/auth` | 本地默认是 `launchbase`。生产环境使用真实 Upstash token。 |
+| `UPSTASH_REDIS_REST_TOKEN` | 必填 | `@repo/redis`、`@repo/db`、`@repo/auth` | 本地默认是 `launchsaas`。生产环境使用真实 Upstash token。 |
 | `BETTER_AUTH_SECRET` | 必填 | `@repo/auth` | 至少 32 个字符。每个环境使用唯一值。 |
 | `GOOGLE_CLIENT_ID` | 可选 | `@repo/auth` | 与 `GOOGLE_CLIENT_SECRET` 同时设置时启用 Google OAuth。 |
 | `GOOGLE_CLIENT_SECRET` | 可选 | `@repo/auth` | 未启用 Google 登录时保持为空。 |
@@ -43,9 +43,9 @@ Package 级 `.env.example` 记录各 package 的本地职责：
 ## 本地默认值
 
 ```txt
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchbase_db"
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchsaas_db"
 UPSTASH_REDIS_REST_URL="http://localhost:8079"
-UPSTASH_REDIS_REST_TOKEN="launchbase"
+UPSTASH_REDIS_REST_TOKEN="launchsaas"
 BETTER_AUTH_SECRET="replace-with-at-least-32-random-characters"
 ```
 

@@ -1,6 +1,6 @@
 ---
 title: 项目设置
-description: 了解如何在本地设置 LaunchBase
+description: 了解如何在本地设置 LaunchSaaS
 icon: Rocket
 ---
 
@@ -31,9 +31,9 @@ openssl rand -base64 32
 本地 web 和 database 流程所需：
 
 ```txt
-DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchbase_db"
+DATABASE_URL="postgresql://postgres:postgres@localhost:5432/launchsaas_db"
 UPSTASH_REDIS_REST_URL="http://localhost:8079"
-UPSTASH_REDIS_REST_TOKEN="launchbase"
+UPSTASH_REDIS_REST_TOKEN="launchsaas"
 BETTER_AUTH_SECRET="replace-with-at-least-32-random-characters"
 ```
 
@@ -80,7 +80,7 @@ pnpm web:dev
 pnpm docs:dev
 ```
 
-web app 使用 `web.launchbase.localhost`；docs 使用 `docs.launchbase.localhost`。
+web app 使用 `web.launchsaas.localhost`；docs 使用 `docs.launchsaas.localhost`。
 
 ## 验证
 

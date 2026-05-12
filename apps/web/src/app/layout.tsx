@@ -5,8 +5,8 @@ import { Providers } from "@/app/providers";
 import { fontsVariable } from "@repo/ui/fonts";
 
 export const metadata: Metadata = {
-  title: "LaunchBase",
-  description: "A production-ready monorepo starter for modern TypeScript products",
+  title: "LaunchSaaS",
+  description: "Production-grade SaaS starter built on LaunchBase",
   alternates: {
     canonical: "/",
     languages: {

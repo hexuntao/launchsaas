@@ -1,14 +1,14 @@
 ---
 title: 项目结构
-description: 当前 LaunchBase 的 app、package、tooling 和文档布局。
+description: 当前 LaunchSaaS 的 app、package、tooling 和文档布局。
 icon: FolderTree
 ---
 
-LaunchBase 是一个由 Turborepo 编排的 pnpm workspace。Apps 拥有可部署界面，packages 拥有可复用的运行时、UI、数据和工具契约。
+LaunchSaaS 是一个由 Turborepo 编排的 pnpm workspace。Apps 拥有可部署界面，packages 拥有可复用的运行时、UI、数据和工具契约。
 
 ## Apps
 
-- `apps/web`：主要 Next.js 产品应用，包含 auth routes、RPC route handlers、admin pages、analytics、telemetry 和 LaunchBase 官网首页。
+- `apps/web`：主要 Next.js 产品应用，包含 auth routes、RPC route handlers、admin pages、analytics、telemetry 和 LaunchSaaS 官网首页。
 - `apps/docs`：Fumadocs 文档站，英文与简体中文内容位于 `content/docs`。
 
 当前仓库没有 `apps/api` 目录。API 行为通过 `apps/web` route handlers 和共享 `@repo/rpc` package contracts 暴露。

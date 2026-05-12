@@ -1,6 +1,6 @@
 # @repo/security
 
-Security headers and Content Security Policy configuration for LaunchBase.
+Security headers and Content Security Policy configuration for LaunchSaaS.
 
 ## Purpose
 

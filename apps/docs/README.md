@@ -1,6 +1,6 @@
-# LaunchBase Docs
+# LaunchSaaS Docs
 
-Fumadocs documentation site for LaunchBase.
+Fumadocs documentation site for LaunchSaaS.
 
 ## Scope
 
@@ -24,5 +24,5 @@ pnpm docs:build
 - English is the default public documentation entry.
 - Simplified Chinese mirrors the same structure for local developer documentation.
 - Do not document env keys before code reads them.
-- Preserve upstream `stack-found/vazen` attribution only in license, NOTICE, and upstream sync contexts.
-- Keep visual language aligned with the main LaunchBase site: neutral, precise, documentation-first, and developer-focused.
+- Preserve LaunchBase foundation notes and upstream `stack-found/vazen` attribution only in license, NOTICE, and upstream sync contexts.
+- Keep visual language aligned with the main LaunchSaaS site: neutral, precise, documentation-first, and developer-focused.

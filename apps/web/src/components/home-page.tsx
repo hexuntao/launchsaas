@@ -3,9 +3,9 @@ import { buttonVariants } from "@repo/ui/button";
 import { cn } from "@repo/ui/lib/utils";
 
 const links = {
-  docs: "https://launchbase-docs.vercel.app",
-  github: "https://github.com/hexuntao/launchbase",
-  deploy: "https://vercel.com/new/clone?repository-url=https://github.com/hexuntao/launchbase",
+  docs: "https://launchsaas-docs.vercel.app",
+  github: "https://github.com/hexuntao/launchsaas",
+  deploy: "https://vercel.com/new/clone?repository-url=https://github.com/hexuntao/launchsaas",
 };
 
 const navItems = [
@@ -29,7 +29,7 @@ export function HomePage({ locale }: { locale: Locale }) {
   return (
     <main className="bg-background text-foreground min-h-svh">
       <Header dictionary={dictionary.home} locale={locale} />
-      <Hero dictionary={dictionary.home} locale={locale} />
+      <Hero dictionary={dictionary.home} />
       <FeatureSection dictionary={dictionary.home} />
       <ArchitectureSection dictionary={dictionary.home} />
       <WorkflowSection dictionary={dictionary.home} />
@@ -45,9 +45,9 @@ function Header({ dictionary, locale }: { dictionary: HomeDictionary; locale: Lo
         <a
           href={getLocalizedPath(locale, "/")}
           className="flex min-w-0 items-center gap-3"
-          aria-label="LaunchBase home"
+          aria-label="LaunchSaaS home"
         >
-          <img src="/logo.svg" alt="LaunchBase" className="h-8 w-auto shrink-0" />
+          <img src="/logo.svg" alt="LaunchSaaS" className="h-8 w-auto shrink-0" />
         </a>
         <nav
           className="text-muted-foreground hidden items-center gap-7 text-sm md:flex"
@@ -82,13 +82,13 @@ function Header({ dictionary, locale }: { dictionary: HomeDictionary; locale: Lo
   );
 }
 
-function Hero({ dictionary, locale }: { dictionary: HomeDictionary; locale: Locale }) {
+function Hero({ dictionary }: { dictionary: HomeDictionary }) {
   return (
     <section className="border-b border-[var(--border-subtle)]">
       <div className="mx-auto grid w-full max-w-7xl gap-12 px-5 py-16 sm:px-8 lg:grid-cols-[1.05fr_0.95fr] lg:py-24">
         <div className="flex flex-col justify-center">
           <h1 className="max-w-4xl text-5xl leading-[1.04] font-semibold tracking-[-0.02em] sm:text-6xl">
-            <HeroTitle title={dictionary.title} locale={locale} />
+            <HeroTitle title={dictionary.title} />
           </h1>
           <p className="text-muted-foreground mt-6 max-w-2xl text-lg leading-8">{dictionary.description}</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -115,16 +115,8 @@ function Hero({ dictionary, locale }: { dictionary: HomeDictionary; locale: Loca
   );
 }
 
-function HeroTitle({ title, locale }: { title: string; locale: Locale }) {
-  if (locale !== "en") {
-    return title;
-  }
-
-  return (
-    <>
-      Launch faster with a <span className="whitespace-nowrap">production-grade</span> TypeScript monorepo.
-    </>
-  );
+function HeroTitle({ title }: { title: string }) {
+  return title;
 }
 
 function ProductPreview({ dictionary }: { dictionary: HomeDictionary }) {
@@ -138,7 +130,7 @@ function ProductPreview({ dictionary }: { dictionary: HomeDictionary }) {
             <span className="size-2.5 rounded-full bg-neutral-300" />
             <span className="size-2.5 rounded-full bg-neutral-300" />
           </div>
-          <span className="font-commitmono text-muted-foreground text-xs">launchbase/workspace</span>
+          <span className="font-commitmono text-muted-foreground text-xs">launchsaas/workspace</span>
         </div>
         <div className="bg-border grid gap-px lg:grid-cols-[0.88fr_1.12fr]">
           <FileTree title={dictionary.preview.treeTitle} />

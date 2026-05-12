@@ -1,6 +1,6 @@
 # @repo/auth
 
-Better Auth integration for LaunchBase.
+Better Auth integration for LaunchSaaS.
 
 ## Purpose
 

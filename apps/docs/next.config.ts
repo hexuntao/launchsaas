@@ -9,7 +9,7 @@ const nextConfig: NextConfig = {
   cacheComponents: true,
   transpilePackages: ["@repo/ui"],
   typedRoutes: true,
-  allowedDevOrigins: ["docs.launchbase.localhost", "*.docs.launchbase.localhost"],
+  allowedDevOrigins: ["docs.launchsaas.localhost", "*.docs.launchsaas.localhost"],
 };
 
 const NextApp = () => {

@@ -1,7 +1,7 @@
 ---
 title: 故障排查
 description: 常见本地开发、docs、build、env 和部署问题。
-icon: CircleHelp
+icon: CircleQuestionMark
 ---
 
 ## Env validation 失败
@@ -14,7 +14,7 @@ icon: CircleHelp
 ## 数据库无法连接
 
 - 本地数据库工作前运行 `pnpm docker:up`。
-- 默认本地 Docker 设置下，确认 `DATABASE_URL` 指向 `postgresql://postgres:postgres@localhost:5432/launchbase_db`。
+- 默认本地 Docker 设置下，确认 `DATABASE_URL` 指向 `postgresql://postgres:postgres@localhost:5432/launchsaas_db`。
 - 检查是否已有其他 PostgreSQL 进程占用 `5432` 端口。
 
 ## Docs 导航异常
@@ -26,7 +26,7 @@ icon: CircleHelp
 
 ## 本地域名无法解析
 
-开发脚本使用 `portless`，预期域名为 `web.launchbase.localhost` 和 `docs.launchbase.localhost`。如果浏览器或网络设置无法解析，使用 dev server 输出的本地端口访问。
+开发脚本使用 `portless`，预期域名为 `web.launchsaas.localhost` 和 `docs.launchsaas.localhost`。如果浏览器或网络设置无法解析，使用 dev server 输出的本地端口访问。
 
 ## Vercel 构建无法解析 packages
 

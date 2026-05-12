@@ -9,7 +9,7 @@ export function DocsSidebarToolbar() {
     <div className="bg-fd-secondary/50 text-fd-muted-foreground flex items-center gap-1 rounded-lg border p-0.5">
       <LanguageSelect />
       <a
-        href="https://github.com/hexuntao/launchbase"
+        href="https://github.com/hexuntao/launchsaas"
         target="_blank"
         rel="noreferrer noopener"
         aria-label="GitHub"
