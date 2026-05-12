@@ -27,7 +27,7 @@ catalog:
   motion: ^12.38.0
 catalogs:
   auth:
-    "@better-auth/infra": 0.2.6
+    "@better-auth/infra": 0.2.7
     better-auth: 1.6.9
   next:
     next: 16.2.6
