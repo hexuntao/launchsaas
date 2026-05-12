@@ -1,0 +1,40 @@
+{
+  "name": "docs",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "next build",
+    "clean": "rimraf .next .source .turbo node_modules",
+    "dev": "portless",
+    "dev:docs": "next dev",
+    "lint": "pnpm --dir ../../tooling/oxlint exec oxlint --config base.ts \"$PWD\"",
+    "postinstall": "fumadocs-mdx",
+    "start": "next start",
+    "typecheck": "next typegen && fumadocs-mdx && tsc --noEmit"
+  },
+  "dependencies": {
+    "fumadocs-core": "16.8.7",
+    "fumadocs-mdx": "14.3.2",
+    "fumadocs-ui": "16.8.7",
+    "lucide-react": "^1.14.0",
+    "motion": "catalog:",
+    "next": "catalog:next",
+    "react": "catalog:react",
+    "react-dom": "catalog:react"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "workspace:*",
+    "@repo/ui": "workspace:*",
+    "@tailwindcss/postcss": "catalog:",
+    "@types/mdx": "^2.0.13",
+    "@types/node": "catalog:",
+    "@types/react": "catalog:react",
+    "@types/react-dom": "catalog:react",
+    "typescript": "catalog:"
+  },
+  "portless": {
+    "name": "docs.launchbase",
+    "script": "dev:docs"
+  }
+}

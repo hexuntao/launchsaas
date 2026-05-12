@@ -1,0 +1,23 @@
+{
+  "name": "@repo/security",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./security-headers": "./src/security-headers.ts"
+  },
+  "scripts": {
+    "clean": "rimraf node_modules .turbo",
+    "lint": "pnpm --dir ../../tooling/oxlint exec oxlint --config base.ts \"$PWD\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@nosecone/next": "1.4.0",
+    "@t3-oss/env-nextjs": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "title": "LaunchBase",
+  "root": true,
+  "pages": [
+    "---Introduction---",
+    "...(introduction)",
+    "---Guides---",
+    "getting-started",
+    "ai-coding",
+    "---Architecture---",
+    "architecture",
+    "---Reference---",
+    "reference",
+    "security"
+  ]
+}

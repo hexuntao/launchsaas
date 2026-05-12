@@ -1,0 +1,73 @@
+---
+title: AI Coding Workflow
+description: Use Codex, Claude Code, and other AI coding agents safely in LaunchBase.
+icon: Bot
+---
+
+## Required reading
+
+Before changing files, an AI coding agent must read:
+
+- Root `AGENTS.md`.
+- The relevant app or package `AGENTS.md`.
+- `apps/web/DESIGN.md` for UI work.
+- The package README when changing package exports or boundaries.
+- The closest docs page when changing documented behavior.
+
+The agent should also read the files it plans to edit and nearby tests or docs that define the existing pattern.
+
+## What the rule files do
+
+- Root `AGENTS.md` defines repository identity, package boundaries, security rules, CI requirements, env rules, and upstream attribution requirements.
+- App-level `AGENTS.md` files define what the app owns and what it must not import.
+- Package-level `AGENTS.md` files define package responsibility, forbidden changes, dependency boundaries, and focused validation commands.
+- `apps/web/DESIGN.md` defines the LaunchBase engineering minimalism visual system for UI and asset work.
+
+These files are not suggestions. They are local contracts that should guide both human and AI edits.
+
+## Recommended workflow
+
+1. Read relevant files and identify existing patterns.
+2. Propose a minimal plan for non-trivial changes.
+3. Edit the smallest scope that solves the task.
+4. Run the relevant validation commands.
+5. Summarize changed files, validation results, and remaining risks.
+
+## Boundaries that prevent architecture drift
+
+- Apps compose packages; packages do not import from `apps/*`.
+- `@repo/ui` stays presentation-focused and must not import auth, db, rpc, telemetry, security, analytics, or app code.
+- Database schema and clients stay in `@repo/db`.
+- Auth setup stays in `@repo/auth`.
+- Redis clients stay in `@repo/redis`.
+- Browser analytics stays in `@repo/analytics`; Sentry and Evlog stay in `@repo/telemetry`.
+- Security headers and CSP stay in `@repo/security`.
+
+When the requested change crosses a boundary, document the reason and update the relevant package README or docs page.
+
+## Forbidden actions
+
+- Do not commit secrets, tokens, DSNs, API keys, or `.env` files.
+- Do not bypass, remove, or weaken CI, lint, typecheck, or build checks.
+- Do not change unrelated architecture or package ownership.
+- Do not hide that LaunchBase is derived from upstream `stack-found/vazen`.
+- Do not treat `apps/web/src/proxy.ts` as an admin authorization boundary.
+
+## Review workflow
+
+Use this handoff shape for AI-assisted tasks:
+
+1. Changed files and why.
+2. Validation commands and results.
+3. Old-brand or security-sensitive content touched.
+4. Known limitations or checks that could not run.
+5. Whether docs, env examples, package READMEs, or design rules were updated.
+
+## Codex prompt example
+
+```txt
+You are working in hexuntao/launchbase. Before editing, read root AGENTS.md,
+the relevant app/package AGENTS.md, and nearby code. Make the smallest change
+that solves the task, preserve Vazen attribution, do not commit secrets, and
+run pnpm lint, pnpm typecheck, and pnpm build before summarizing results.
+```

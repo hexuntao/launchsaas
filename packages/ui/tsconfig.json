@@ -1,0 +1,10 @@
+{
+  "extends": "@repo/tsconfig/app/dom",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src"],
+  "exclude": ["dist", "build", "node_modules"]
+}
