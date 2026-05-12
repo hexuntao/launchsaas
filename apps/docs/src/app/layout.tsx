@@ -1,5 +1,6 @@
 import { RootProvider } from "fumadocs-ui/provider/next";
 import "@/styles/global.css";
+import { docsConfig, websiteConfig } from "@repo/config";
 import { type Metadata, type Viewport } from "next";
 import { domAnimation, LazyMotion } from "motion/react";
 import * as m from "motion/react-m";
@@ -8,25 +9,25 @@ import { i18nUI } from "@/lib/i18n";
 
 export const metadata: Metadata = {
   title: {
-    template: "%s | LaunchSaaS Docs",
-    default: "LaunchSaaS Docs",
+    template: docsConfig.titleTemplate,
+    default: docsConfig.title,
   },
-  description: "Developer documentation for LaunchSaaS, a production-grade SaaS starter built on LaunchBase.",
+  description: docsConfig.description,
   icons: {
     icon: [
       {
         media: "(prefers-color-scheme: light)",
-        url: "/images/icon.svg",
-        href: "/images/icon.svg",
+        url: websiteConfig.icon.docsSrc,
+        href: websiteConfig.icon.docsSrc,
       },
       {
         media: "(prefers-color-scheme: dark)",
-        url: "/images/icon.svg",
-        href: "/images/icon.svg",
+        url: websiteConfig.icon.docsSrc,
+        href: websiteConfig.icon.docsSrc,
       },
     ],
   },
-  metadataBase: new URL("https://launchsaas.dev"),
+  metadataBase: new URL(websiteConfig.url),
 };
 
 export const viewport: Viewport = {

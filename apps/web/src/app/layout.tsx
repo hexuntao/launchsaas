@@ -1,12 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import "@/styles/globals.css";
+import { websiteConfig } from "@repo/config";
 import { cn } from "@repo/ui/lib/utils";
 import { Providers } from "@/app/providers";
 import { fontsVariable } from "@repo/ui/fonts";
 
 export const metadata: Metadata = {
-  title: "LaunchSaaS",
-  description: "Production-grade SaaS starter built on LaunchBase",
+  title: websiteConfig.name,
+  description: websiteConfig.description.en,
   alternates: {
     canonical: "/",
     languages: {
@@ -15,7 +16,7 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: [{ url: "/icon.svg", href: "/icon.svg" }],
+    icon: [{ url: websiteConfig.icon.src, href: websiteConfig.icon.src }],
   },
 };
 

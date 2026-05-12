@@ -1,0 +1,34 @@
+{
+  "name": "@repo/config",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./auth": "./src/auth.ts",
+    "./billing": "./src/billing.ts",
+    "./credits": "./src/credits.ts",
+    "./docs": "./src/docs.ts",
+    "./features": "./src/features.ts",
+    "./footer": "./src/footer.tsx",
+    "./navbar": "./src/navbar.tsx",
+    "./newsletter": "./src/newsletter.ts",
+    "./price": "./src/price.ts",
+    "./routes": "./src/routes.ts",
+    "./sidebar": "./src/sidebar.tsx",
+    "./social": "./src/social.ts",
+    "./storage": "./src/storage.ts",
+    "./types": "./src/types.ts",
+    "./website": "./src/website.ts"
+  },
+  "scripts": {
+    "clean": "rimraf node_modules .turbo",
+    "lint": "pnpm --dir ../../tooling/oxlint exec oxlint --config base.ts \"$PWD\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@repo/tsconfig": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

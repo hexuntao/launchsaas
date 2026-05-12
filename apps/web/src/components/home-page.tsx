@@ -1,19 +1,7 @@
 import { getDictionary, getLocalizedPath, type Locale } from "@/lib/i18n";
+import { featuresConfig, footerConfig, navbarConfig, websiteConfig, type FeatureFlagKey } from "@repo/config";
 import { buttonVariants } from "@repo/ui/button";
 import { cn } from "@repo/ui/lib/utils";
-
-const links = {
-  docs: "https://launchsaas-docs.vercel.app",
-  github: "https://github.com/hexuntao/launchsaas",
-  deploy: "https://vercel.com/new/clone?repository-url=https://github.com/hexuntao/launchsaas",
-};
-
-const navItems = [
-  { href: "#docs" },
-  { href: "#templates" },
-  { href: "#packages" },
-  { href: links.github },
-] as const;
 
 const fileTree = [
   ["apps", "web", "docs"],
@@ -22,6 +10,10 @@ const fileTree = [
 ] as const;
 
 type HomeDictionary = ReturnType<typeof getDictionary>["home"];
+
+function isFeatureEnabled(feature: FeatureFlagKey | undefined) {
+  return feature ? featuresConfig[feature] : true;
+}
 
 export function HomePage({ locale }: { locale: Locale }) {
   const dictionary = getDictionary(locale);
@@ -33,7 +25,7 @@ export function HomePage({ locale }: { locale: Locale }) {
       <FeatureSection dictionary={dictionary.home} />
       <ArchitectureSection dictionary={dictionary.home} />
       <WorkflowSection dictionary={dictionary.home} />
-      <Footer dictionary={dictionary.home} locale={locale} />
+      <Footer locale={locale} />
     </main>
   );
 }
@@ -45,35 +37,44 @@ function Header({ dictionary, locale }: { dictionary: HomeDictionary; locale: Lo
         <a
           href={getLocalizedPath(locale, "/")}
           className="flex min-w-0 items-center gap-3"
-          aria-label="LaunchSaaS home"
+          aria-label={`${websiteConfig.name} home`}
         >
-          <img src="/logo.svg" alt="LaunchSaaS" className="h-8 w-auto shrink-0" />
+          <img src={websiteConfig.logo.src} alt={websiteConfig.logo.alt} className="h-8 w-auto shrink-0" />
         </a>
         <nav
           className="text-muted-foreground hidden items-center gap-7 text-sm md:flex"
           aria-label="Primary navigation"
         >
-          {dictionary.nav.map((item, index) => (
+          {navbarConfig.filter((item) => isFeatureEnabled(item.feature)).map((item) => (
             <a
-              key={item}
-              href={navItems[index]?.href ?? links.github}
+              key={item.href}
+              href={item.href}
               className="hover:text-foreground transition-colors"
+              target={item.external ? "_blank" : undefined}
+              rel={item.external ? "noreferrer" : undefined}
             >
-              {item}
+              {item.label[locale]}
             </a>
           ))}
         </nav>
         <div className="flex items-center gap-2">
           <a
-            href={links.github}
+            href={websiteConfig.repositoryUrl}
             className={cn(
               buttonVariants({ variant: "outline", size: "lg" }),
               "hidden rounded-full px-4 sm:inline-flex"
             )}
+            target="_blank"
+            rel="noreferrer"
           >
             {dictionary.github}
           </a>
-          <a href={links.deploy} className={cn(buttonVariants({ size: "lg" }), "rounded-full px-4")}>
+          <a
+            href={websiteConfig.deployUrl}
+            className={cn(buttonVariants({ size: "lg" }), "rounded-full px-4")}
+            target="_blank"
+            rel="noreferrer"
+          >
             {dictionary.deploy}
           </a>
         </div>
@@ -93,17 +94,21 @@ function Hero({ dictionary }: { dictionary: HomeDictionary }) {
           <p className="text-muted-foreground mt-6 max-w-2xl text-lg leading-8">{dictionary.description}</p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a
-              href={links.docs}
+              href={websiteConfig.docsUrl}
               className={cn(buttonVariants({ size: "lg" }), "h-11 rounded-full px-5 text-sm")}
+              target="_blank"
+              rel="noreferrer"
             >
               {dictionary.primaryCta}
             </a>
             <a
-              href={links.github}
+              href={websiteConfig.repositoryUrl}
               className={cn(
                 buttonVariants({ variant: "outline", size: "lg" }),
                 "h-11 rounded-full px-5 text-sm"
               )}
+              target="_blank"
+              rel="noreferrer"
             >
               {dictionary.secondaryCta}
             </a>
@@ -302,21 +307,23 @@ function SectionHeading({ title, description }: { title: string; description: st
   );
 }
 
-function Footer({ dictionary, locale }: { dictionary: HomeDictionary; locale: Locale }) {
+function Footer({ locale }: { locale: Locale }) {
   return (
     <footer className="border-border bg-background border-t">
       <div className="text-muted-foreground mx-auto flex w-full max-w-7xl flex-col gap-5 px-5 py-8 text-sm sm:flex-row sm:items-center sm:justify-between sm:px-8">
-        <p>{dictionary.footer}</p>
+        <p>{footerConfig.text[locale]}</p>
         <div className="flex items-center gap-4">
-          <a href={links.github} className="hover:text-foreground">
-            GitHub
-          </a>
-          <a href={links.docs} className="hover:text-foreground">
-            Docs
-          </a>
-          <a href="/LICENSE" className="hover:text-foreground">
-            License
-          </a>
+          {footerConfig.links.filter((item) => isFeatureEnabled(item.feature)).map((item) => (
+            <a
+              key={item.href}
+              href={item.href}
+              className="hover:text-foreground"
+              target={item.external ? "_blank" : undefined}
+              rel={item.external ? "noreferrer" : undefined}
+            >
+              {item.label[locale]}
+            </a>
+          ))}
           <a href={getLocalizedPath(locale === "en" ? "zh" : "en", "/")} className="hover:text-foreground">
             {locale === "en" ? "中文" : "English"}
           </a>

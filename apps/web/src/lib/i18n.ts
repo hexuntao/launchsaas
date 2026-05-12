@@ -1,3 +1,5 @@
+import { websiteConfig } from "@repo/config";
+
 export const locales = ["en", "zh"] as const;
 export type Locale = (typeof locales)[number];
 
@@ -18,7 +20,7 @@ export function getLocalizedPath(locale: Locale, path: string) {
 export const dictionaries = {
   en: {
     metadata: {
-      description: "Production-grade SaaS starter built on LaunchBase",
+      description: websiteConfig.description.en,
     },
     home: {
       nav: ["Docs", "Templates", "Packages", "GitHub"],
@@ -88,7 +90,7 @@ export const dictionaries = {
   },
   zh: {
     metadata: {
-      description: "基于 LaunchBase 的生产级 SaaS starter",
+      description: websiteConfig.description.zh,
     },
     home: {
       nav: ["文档", "模板", "包", "GitHub"],

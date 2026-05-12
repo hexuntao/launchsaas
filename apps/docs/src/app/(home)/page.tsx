@@ -1,6 +1,7 @@
 import { CopyCodeBlock } from "@/components/ui/copy-code-block";
 import { Icons } from "@/components/ui/icons";
 import { getDictionary, getLocalizedPath, type Locale } from "@/lib/i18n";
+import { websiteConfig } from "@repo/config";
 import * as motion from "motion/react-client";
 
 export default function HomePage({ locale = "en" }: { locale?: Locale }) {
@@ -65,7 +66,7 @@ export default function HomePage({ locale = "en" }: { locale?: Locale }) {
                 <Icons.LinkSquare />
               </a>
               <a
-                href="https://launchsaas-web.vercel.app"
+                href={websiteConfig.webUrl}
                 target="_blank"
                 rel="noreferrer"
                 className="border-border text-foreground hover:bg-muted inline-flex cursor-pointer items-center justify-center gap-2 rounded-full border px-4 py-2.5 text-sm font-medium transition-colors"

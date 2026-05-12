@@ -1,5 +1,6 @@
 import { HomePage } from "@/components/home-page";
 import { getDictionary, isLocale } from "@/lib/i18n";
+import { websiteConfig } from "@repo/config";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
@@ -22,7 +23,7 @@ export async function generateMetadata(props: { params: Promise<{ lang: string }
   if (!isLocale(lang) || lang === "en") notFound();
 
   return {
-    title: "LaunchSaaS",
+    title: websiteConfig.name,
     description: getDictionary(lang).metadata.description,
     alternates: {
       canonical: `/${lang}`,
