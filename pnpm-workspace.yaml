@@ -42,4 +42,4 @@ catalogs:
     "react-dom": 19.2.6
   tanstack:
     "@tanstack/react-query": ^5.100.9
-    "@tanstack/react-query-devtools": ^5.100.9
+    "@tanstack/react-query-devtools": ^5.100.10
