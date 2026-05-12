@@ -1,0 +1,25 @@
+---
+title: 从 LaunchBase 更新
+description: 上游同步时保留 LaunchBase 和 Vazen 来源关系。
+icon: GitBranch
+---
+
+# 从 LaunchBase 更新
+
+LaunchSaaS built on LaunchBase。
+
+LaunchBase 派生自上游 stack-found/vazen。
+
+在 docs、license notes 和 upstream sync workflows 中保留来源说明，同时保持 LaunchSaaS 为当前产品身份。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/introduction](/zh/docs/introduction)
+- [/zh/docs/deployment/vercel](/zh/docs/deployment/vercel)

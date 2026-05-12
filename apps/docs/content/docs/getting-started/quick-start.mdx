@@ -1,0 +1,25 @@
+---
+title: Quick Start
+description: Set up LaunchSaaS locally and verify the monorepo.
+icon: Rocket
+---
+
+# Quick Start
+
+Install dependencies with pnpm, copy env examples into local-only `.env` files, start local services, then run the web and docs apps.
+
+Use focused checks while working and the full baseline before handoff.
+
+The worker app is created in TASK-009, so treat worker commands as planned until that task is complete.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/getting-started/installation](/docs/getting-started/installation)
+- [/docs/getting-started/environment](/docs/getting-started/environment)

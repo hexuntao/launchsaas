@@ -1,0 +1,25 @@
+---
+title: Feature Flags
+description: Use feature flags to expose completed capabilities deliberately.
+icon: ToggleLeft
+---
+
+# Feature Flags
+
+Feature flags should reflect what the app can safely render or route to.
+
+Do not mark billing, credits, storage, newsletter, API keys, or worker behavior complete before their TASKs finish.
+
+Flags are configuration, not authorization. Enforce access control on the server.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/configuration/docs](/docs/configuration/docs)
+- [/docs/core/auth](/docs/core/auth)

@@ -1,0 +1,31 @@
+---
+title: Vercel 部署
+description: 将 web 和 docs 应用部署到 Vercel。
+icon: Cloud
+---
+
+# Vercel 部署
+
+将 `apps/web` 和 `apps/docs` 作为独立 Vercel project 或独立配置的 project target 部署。
+
+使用 pnpm、Node.js 22 和 package scripts 中的任务级 build command。
+
+不要为了让部署通过而削弱 CI 或安全检查。
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/deployment/trigger-dev](/zh/docs/deployment/trigger-dev)
+- [/zh/docs/deployment/environment-checklist](/zh/docs/deployment/environment-checklist)

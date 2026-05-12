@@ -1,0 +1,25 @@
+---
+title: 支付订阅
+description: Stripe billing 边界和 webhook 权威。
+icon: CreditCard
+---
+
+# 支付订阅
+
+Billing 会在 TASK-007 通过 `packages/billing` 和 `apps/web/src/app/api/*` 下的 API route 实现。
+
+Stripe webhook 状态是权威；不要只信任前端 success URL。
+
+Webhook event ID 必须幂等，积分发放必须带 idempotency key。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/core/credits](/zh/docs/core/credits)
+- [/zh/docs/deployment/stripe-webhook](/zh/docs/deployment/stripe-webhook)

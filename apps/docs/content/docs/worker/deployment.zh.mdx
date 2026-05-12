@@ -1,0 +1,25 @@
+---
+title: Worker 部署
+description: 安全部署 Trigger.dev worker tasks。
+icon: CloudUpload
+---
+
+# Worker 部署
+
+worker 部署会在 `apps/worker` 存在后于 TASK-015 最终完成。
+
+记录所需 Trigger.dev project setup，但不要提交真实 secret。
+
+将 worker 部署与 Vercel web/docs 部署分开。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/deployment/trigger-dev](/zh/docs/deployment/trigger-dev)
+- [/zh/docs/deployment/environment-checklist](/zh/docs/deployment/environment-checklist)

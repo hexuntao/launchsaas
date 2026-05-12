@@ -1,0 +1,25 @@
+---
+title: 环境变量清单
+description: 跟踪所需环境值，但不提交 secret。
+icon: ClipboardCheck
+---
+
+# 环境变量清单
+
+使用 `.env.example` 文件保存 placeholder，真实值放入本地 `.env`。
+
+只记录当前代码实际读取的 key。
+
+最终部署和 smoke test 验证会在 TASK-015 完成。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/codebase/formatting-linting](/zh/docs/codebase/formatting-linting)
+- [/zh/docs/getting-started/local-development](/zh/docs/getting-started/local-development)

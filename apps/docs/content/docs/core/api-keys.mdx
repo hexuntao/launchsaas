@@ -1,0 +1,25 @@
+---
+title: API Keys
+description: API key management and verification boundaries.
+icon: KeyRound
+---
+
+# API Keys
+
+API keys are implemented in TASK-011 through `packages/api-keys` and stable API routes outside locale groups.
+
+Full keys are revealed once; persistent storage keeps hash, prefix, mask metadata, and timestamps.
+
+Revoked keys must fail verification immediately.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/user-management](/docs/core/user-management)
+- [/docs/deployment/environment-checklist](/docs/deployment/environment-checklist)

@@ -1,0 +1,25 @@
+---
+title: Queues
+description: Predefined queue contracts for worker tasks.
+icon: ListTree
+---
+
+# Queues
+
+The planned queues are billing, credits, email, and maintenance.
+
+Queue definitions should be shared by worker tasks and should not duplicate package business logic.
+
+Concurrency limits should be explicit and conservative.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/worker/scheduled-tasks](/docs/worker/scheduled-tasks)
+- [/docs/core/billing](/docs/core/billing)

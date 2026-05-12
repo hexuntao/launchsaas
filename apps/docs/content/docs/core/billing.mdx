@@ -1,0 +1,25 @@
+---
+title: Billing
+description: Stripe billing boundaries and webhook authority.
+icon: CreditCard
+---
+
+# Billing
+
+Billing is implemented in TASK-007 through `packages/billing` and API routes under `apps/web/src/app/api/*`.
+
+Stripe webhook state is authoritative; never trust only the frontend success URL.
+
+Webhook event IDs must be idempotent and credit grants must include an idempotency key.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/credits](/docs/core/credits)
+- [/docs/deployment/stripe-webhook](/docs/deployment/stripe-webhook)

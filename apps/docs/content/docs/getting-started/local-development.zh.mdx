@@ -1,0 +1,25 @@
+---
+title: 本地开发
+description: 运行 monorepo 使用的应用和验证命令。
+icon: Terminal
+---
+
+# 本地开发
+
+docs 应用使用 `docs` package scripts，以及根目录的 `pnpm docs:dev` / `pnpm docs:build` helper。
+
+web 应用通过 `pnpm web:dev`、`pnpm web:build` 和根检查单独验证。
+
+迭代时运行最小有效命令，最终验证结果记录到 TASK receipt。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/codebase/formatting-linting](/zh/docs/codebase/formatting-linting)
+- [/zh/docs/deployment/vercel](/zh/docs/deployment/vercel)

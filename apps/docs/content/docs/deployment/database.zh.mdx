@@ -1,0 +1,25 @@
+---
+title: 数据库配置
+description: 准备 PostgreSQL 和 Drizzle 管理的 schema 变更。
+icon: Database
+---
+
+# 数据库配置
+
+`packages/db` 负责 schema 和 database access。
+
+未经用户明确批准，不运行 migration。
+
+TASK-005 定义 v0.1 SaaS schema，并记录 migration 未执行状态。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/deployment/r2-storage](/zh/docs/deployment/r2-storage)
+- [/zh/docs/codebase/project-structure](/zh/docs/codebase/project-structure)

@@ -1,4 +1,9 @@
 {
-  "title": "Guides",
-  "pages": ["environment-variables", "development-workflow", "deployment"]
+  "title": "Getting Started",
+  "pages": [
+    "quick-start",
+    "installation",
+    "environment",
+    "local-development"
+  ]
 }

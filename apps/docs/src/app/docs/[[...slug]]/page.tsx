@@ -5,9 +5,16 @@ import { getMDXComponents } from "@/mdx-components";
 import type { Metadata } from "next";
 import { createRelativeLink } from "fumadocs-ui/mdx";
 
+function isLegacyDirectoryLocaleSlug(slug: string[]) {
+  return slug[0] === "zh";
+}
+
 export default async function Page(props: PageProps<"/docs/[[...slug]]">) {
   const params = await props.params;
-  const page = source.getPage(params.slug, "en");
+  const slug = params.slug ?? ["introduction"];
+  if (isLegacyDirectoryLocaleSlug(slug)) notFound();
+
+  const page = source.getPage(slug, "en");
   if (!page) notFound();
 
   const MDX = page.data.body;
@@ -29,12 +36,18 @@ export default async function Page(props: PageProps<"/docs/[[...slug]]">) {
 }
 
 export async function generateStaticParams() {
-  return source.getPages("en").map((page) => ({ slug: page.slugs }));
+  return source
+    .getPages("en")
+    .filter((page) => !isLegacyDirectoryLocaleSlug(page.slugs))
+    .map((page) => ({ slug: page.slugs }));
 }
 
 export async function generateMetadata(props: PageProps<"/docs/[[...slug]]">): Promise<Metadata> {
   const params = await props.params;
-  const page = source.getPage(params.slug, "en");
+  const slug = params.slug ?? ["introduction"];
+  if (isLegacyDirectoryLocaleSlug(slug)) notFound();
+
+  const page = source.getPage(slug, "en");
   if (!page) notFound();
 
   return {
@@ -44,7 +57,7 @@ export async function generateMetadata(props: PageProps<"/docs/[[...slug]]">): P
       canonical: page.url,
       languages: {
         en: page.url,
-        "zh-CN": source.getPage(params.slug, "zh")?.url ?? "/zh/docs",
+        "zh-CN": source.getPage(slug, "zh")?.url ?? "/zh/docs",
       },
     },
     openGraph: {

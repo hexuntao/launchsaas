@@ -1,0 +1,33 @@
+---
+title: Website Configuration
+description: Customize product identity through websiteConfig.
+icon: Globe
+---
+
+# Website Configuration
+
+`websiteConfig` owns product name, URLs, logo paths, description, repository URL, deploy URL, and attribution strings.
+
+Keep LaunchSaaS as the current product identity unless a project intentionally rebrands the starter.
+
+Preserve the LaunchBase and stack-found/vazen attribution when updating website copy.
+
+## Example
+
+```ts
+import { docsConfig, websiteConfig } from "@repo/config";
+
+console.log(websiteConfig.name, docsConfig.baseUrl);
+```
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/configuration/navbar](/docs/configuration/navbar)
+- [/docs/configuration/footer](/docs/configuration/footer)

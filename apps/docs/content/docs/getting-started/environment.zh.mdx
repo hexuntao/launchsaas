@@ -1,0 +1,25 @@
+---
+title: 环境配置
+description: 只使用代码实际读取的环境变量 key。
+icon: KeyRound
+---
+
+# 环境配置
+
+只在 `.env.example` 文件中保留示例，绝不提交真实 `.env` 文件。
+
+TASK-004 不得在 provider 代码读取之前发明 billing、email、storage 或 worker env key。
+
+后续 TASK 新增 provider 代码时，在同一 TASK 内更新对应 env examples。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/configuration/overview](/zh/docs/configuration/overview)
+- [/zh/docs/deployment/environment-checklist](/zh/docs/deployment/environment-checklist)

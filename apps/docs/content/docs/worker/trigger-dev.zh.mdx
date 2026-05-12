@@ -1,0 +1,25 @@
+---
+title: Trigger.dev Worker
+description: v0.1 后台任务的 worker app 范围。
+icon: Workflow
+---
+
+# Trigger.dev Worker
+
+`apps/worker` 会在 TASK-009 创建，并负责 Trigger.dev queues 和 tasks。
+
+不要在 TASK-009 之前创建 worker 代码。
+
+生产后台任务不得依赖 cron-job.org。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/worker/queues](/zh/docs/worker/queues)
+- [/zh/docs/deployment/trigger-dev](/zh/docs/deployment/trigger-dev)

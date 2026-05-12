@@ -25,7 +25,7 @@ LaunchSaaS 是一个由 Turborepo 编排的 pnpm workspace。Apps 拥有可部�
 - `packages/telemetry`：Sentry 和 Evlog instrumentation 导出。
 - `packages/email`：React Email templates 和渲染工具。
 
-当前仓库没有 `packages/config` 或 `packages/types` 目录。共享 TypeScript 配置位于 `tooling/tsconfig`。
+`packages/config` 负责 LaunchSaaS 静态产品配置。当前仓库没有独立的 `packages/types` 目录；共享 TypeScript 配置位于 `tooling/tsconfig`。
 
 ## Tooling 和测试
 

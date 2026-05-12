@@ -1,0 +1,25 @@
+---
+title: 项目结构
+description: 编辑前理解 app 和 package 所有权。
+icon: FolderTree
+---
+
+# 项目结构
+
+`apps/web` 是产品应用，`apps/docs` 是文档产品，`apps/worker` 会在 TASK-009 创建。
+
+Apps 可以依赖 `@repo/*`；shared packages 不能从 `apps/*` 导入。
+
+`packages/config`、`packages/ui`、`packages/auth`、`packages/db`、`packages/redis`、`packages/rpc`、`packages/security`、`packages/analytics`、`packages/telemetry` 和 `packages/email` 是当前 workspace packages。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/codebase/formatting-linting](/zh/docs/codebase/formatting-linting)
+- [/zh/docs/configuration/overview](/zh/docs/configuration/overview)

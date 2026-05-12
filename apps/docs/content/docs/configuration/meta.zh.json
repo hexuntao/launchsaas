@@ -1,0 +1,13 @@
+{
+  "title": "配置",
+  "pages": [
+    "overview",
+    "website",
+    "navbar",
+    "footer",
+    "pricing",
+    "credits",
+    "features",
+    "docs"
+  ]
+}

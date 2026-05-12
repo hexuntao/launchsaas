@@ -1,0 +1,31 @@
+---
+title: Environment Checklist
+description: Track required environment values without committing secrets.
+icon: ClipboardCheck
+---
+
+# Environment Checklist
+
+Use `.env.example` files for placeholders and local `.env` files for real values.
+
+Only document keys that current code reads.
+
+Final deployment and smoke-test verification is completed in TASK-015.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/codebase/formatting-linting](/docs/codebase/formatting-linting)
+- [/docs/getting-started/local-development](/docs/getting-started/local-development)

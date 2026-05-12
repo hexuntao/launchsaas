@@ -1,0 +1,25 @@
+---
+title: 功能开关
+description: 用功能开关有意地暴露已完成能力。
+icon: ToggleLeft
+---
+
+# 功能开关
+
+功能开关应反映应用可以安全渲染或路由到的能力。
+
+在对应 TASK 完成前，不要把 billing、credits、storage、newsletter、API keys 或 worker 行为标记为完成。
+
+功能开关是配置，不是授权；访问控制必须在服务端执行。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/configuration/docs](/zh/docs/configuration/docs)
+- [/zh/docs/core/auth](/zh/docs/core/auth)

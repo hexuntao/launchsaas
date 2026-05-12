@@ -1,0 +1,25 @@
+---
+title: 队列
+description: worker tasks 的预定义队列契约。
+icon: ListTree
+---
+
+# 队列
+
+计划队列包括 billing、credits、email 和 maintenance。
+
+队列定义应由 worker tasks 共享，不重复 package 业务逻辑。
+
+并发限制应明确且保守。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/worker/scheduled-tasks](/zh/docs/worker/scheduled-tasks)
+- [/zh/docs/core/billing](/zh/docs/core/billing)

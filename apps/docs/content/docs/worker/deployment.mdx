@@ -1,0 +1,31 @@
+---
+title: Worker Deployment
+description: Deploy Trigger.dev worker tasks safely.
+icon: CloudUpload
+---
+
+# Worker Deployment
+
+Worker deployment is finalized in TASK-015 after `apps/worker` exists.
+
+Document required Trigger.dev project setup without committing real secrets.
+
+Keep worker deployment separate from Vercel web/docs deployment.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/deployment/trigger-dev](/docs/deployment/trigger-dev)
+- [/docs/deployment/environment-checklist](/docs/deployment/environment-checklist)

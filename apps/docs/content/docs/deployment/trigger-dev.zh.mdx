@@ -1,0 +1,25 @@
+---
+title: Trigger.dev 部署
+description: 在 TASK-009 创建 worker app 后部署它。
+icon: Workflow
+---
+
+# Trigger.dev 部署
+
+Trigger.dev 部署需要 worker app、project configuration 和 provider credentials。
+
+TASK-004 只记录路径，不创建 worker 实现。
+
+最终可执行验证属于 TASK-015。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/deployment/stripe-webhook](/zh/docs/deployment/stripe-webhook)
+- [/zh/docs/worker/trigger-dev](/zh/docs/worker/trigger-dev)

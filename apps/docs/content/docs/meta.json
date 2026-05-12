@@ -1,16 +1,15 @@
 {
-  "title": "LaunchSaaS",
+  "title": "LaunchSaaS Docs",
+  "description": "Documentation for LaunchSaaS",
   "root": true,
+  "icon": "BookOpen",
   "pages": [
-    "---Introduction---",
-    "...(introduction)",
-    "---Guides---",
+    "introduction",
     "getting-started",
-    "ai-coding",
-    "---Architecture---",
-    "architecture",
-    "---Reference---",
-    "reference",
-    "security"
+    "configuration",
+    "core",
+    "worker",
+    "deployment",
+    "codebase"
   ]
 }

@@ -1,0 +1,33 @@
+---
+title: Credits Configuration
+description: Configure credit package defaults without bypassing the ledger.
+icon: Coins
+---
+
+# Credits Configuration
+
+`creditsConfig` can describe packages and starter defaults.
+
+The ledger model is implemented in TASK-008.
+
+Never model credits as a directly mutable `user.credits` field.
+
+## Example
+
+```ts
+import { docsConfig, websiteConfig } from "@repo/config";
+
+console.log(websiteConfig.name, docsConfig.baseUrl);
+```
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/credits](/docs/core/credits)
+- [/docs/configuration/features](/docs/configuration/features)

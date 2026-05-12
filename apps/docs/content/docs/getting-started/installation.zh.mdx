@@ -1,0 +1,25 @@
+---
+title: 安装
+description: 安装依赖并理解 workspace 前置条件。
+icon: Package
+---
+
+# 安装
+
+LaunchSaaS 需要 Node.js 22 或更高版本以及 pnpm 10。
+
+在仓库根目录安装 workspace 依赖。
+
+除非当前 TASK 明确需要且操作者批准，否则不要安装新依赖。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/getting-started/environment](/zh/docs/getting-started/environment)
+- [/zh/docs/codebase/formatting-linting](/zh/docs/codebase/formatting-linting)

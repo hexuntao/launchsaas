@@ -1,0 +1,26 @@
+---
+title: LaunchSaaS 的介绍
+description: 介绍 LaunchSaaS、LaunchBase 关系以及 v0.1 包含的能力。
+icon: Box
+---
+
+# LaunchSaaS 的介绍
+
+LaunchSaaS 是基于 LaunchBase 的生产级 SaaS starter。
+
+LaunchBase 是工程基础，且 LaunchBase 派生自上游 stack-found/vazen。定制或再分发模板时必须保留这层来源说明。
+
+v0.1 聚焦 SaaS core foundation：web、docs、auth、billing、credits、worker、admin、API keys、email、storage 和部署指南。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/getting-started/quick-start](/zh/docs/getting-started/quick-start)
+- [/zh/docs/configuration/overview](/zh/docs/configuration/overview)
+- [/zh/docs/codebase/project-structure](/zh/docs/codebase/project-structure)

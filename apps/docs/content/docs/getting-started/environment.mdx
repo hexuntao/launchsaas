@@ -1,0 +1,35 @@
+---
+title: Environment Setup
+description: Use only env keys that code actually reads.
+icon: KeyRound
+---
+
+# Environment Setup
+
+Keep examples in `.env.example` files and never commit real `.env` files.
+
+TASK-004 must not invent billing, email, storage, or worker env keys before provider code reads them.
+
+When a later TASK adds provider code, update the related env examples in that same TASK.
+
+## Setup
+
+Follow the repository scripts and keep secrets in local environment files only.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/configuration/overview](/docs/configuration/overview)
+- [/docs/deployment/environment-checklist](/docs/deployment/environment-checklist)

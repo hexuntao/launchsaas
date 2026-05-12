@@ -1,0 +1,12 @@
+{
+  "title": "核心能力",
+  "pages": [
+    "auth",
+    "billing",
+    "credits",
+    "api-keys",
+    "user-management",
+    "email",
+    "storage"
+  ]
+}

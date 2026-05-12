@@ -1,0 +1,25 @@
+---
+title: Updating from LaunchBase
+description: Preserve LaunchBase and Vazen lineage during upstream sync.
+icon: GitBranch
+---
+
+# Updating from LaunchBase
+
+LaunchSaaS is built on LaunchBase.
+
+LaunchBase is derived from upstream stack-found/vazen.
+
+Keep attribution visible in docs, license notes, and upstream sync workflows while making LaunchSaaS the current product identity.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/introduction](/docs/introduction)
+- [/docs/deployment/vercel](/docs/deployment/vercel)

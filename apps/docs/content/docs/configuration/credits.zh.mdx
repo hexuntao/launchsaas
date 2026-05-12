@@ -1,0 +1,25 @@
+---
+title: 积分配置
+description: 配置积分包默认值，但不绕过账本。
+icon: Coins
+---
+
+# 积分配置
+
+`creditsConfig` 可以描述积分包和 starter 默认值。
+
+账本模型在 TASK-008 实现。
+
+不要把积分建模成可直接修改的 `user.credits` 字段。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/core/credits](/zh/docs/core/credits)
+- [/zh/docs/configuration/features](/zh/docs/configuration/features)

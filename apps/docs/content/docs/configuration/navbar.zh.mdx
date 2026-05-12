@@ -1,0 +1,25 @@
+---
+title: 导航配置
+description: 通过配置驱动顶层导航。
+icon: PanelTop
+---
+
+# 导航配置
+
+`navbarConfig` 应指向真实产品路由或已记录的外部入口。
+
+除非对应 feature flag 和页面已存在，否则不要把未来能力暴露为 active route。
+
+Docs 链接应使用 `websiteConfig` 中的 docs app URL。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/configuration/footer](/zh/docs/configuration/footer)
+- [/zh/docs/configuration/docs](/zh/docs/configuration/docs)

@@ -1,0 +1,9 @@
+{
+  "title": "快速开始",
+  "pages": [
+    "quick-start",
+    "installation",
+    "environment",
+    "local-development"
+  ]
+}

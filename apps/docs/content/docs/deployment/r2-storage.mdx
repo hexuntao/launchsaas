@@ -1,0 +1,35 @@
+---
+title: R2 Storage Setup
+description: Configure S3-compatible storage without exposing secrets.
+icon: HardDrive
+---
+
+# R2 Storage Setup
+
+Cloudflare R2 is the default documented S3-compatible provider.
+
+Credential examples remain placeholders only and should be added when code reads them.
+
+Signed upload URLs and deletion helpers are implemented in TASK-013.
+
+## Setup
+
+Follow the repository scripts and keep secrets in local environment files only.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/deployment/environment-checklist](/docs/deployment/environment-checklist)
+- [/docs/core/storage](/docs/core/storage)

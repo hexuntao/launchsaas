@@ -1,0 +1,25 @@
+---
+title: Scheduled Tasks
+description: Scheduled task requirements for maintenance workflows.
+icon: CalendarClock
+---
+
+# Scheduled Tasks
+
+Scheduled tasks must include timezone, TTL, and idempotency keys where applicable.
+
+Credits expiration and billing sync are worker responsibilities after their service functions exist.
+
+If external credentials are unavailable locally, record the blocker and validate static typing.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/worker/deployment](/docs/worker/deployment)
+- [/docs/deployment/trigger-dev](/docs/deployment/trigger-dev)

@@ -1,0 +1,25 @@
+---
+title: Auth
+description: SaaS-grade authentication scope for LaunchSaaS v0.1.
+icon: ShieldCheck
+---
+
+# Auth
+
+Auth is owned by `packages/auth` with Better Auth server and client exports.
+
+TASK-006 completes email/password, OAuth, email verification, forgot password, redirects, and banned user guards.
+
+Do not weaken secure cookie, session, middleware, or admin protection behavior.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/billing](/docs/core/billing)
+- [/docs/codebase/project-structure](/docs/codebase/project-structure)

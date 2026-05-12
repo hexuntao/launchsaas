@@ -1,0 +1,35 @@
+---
+title: Database Setup
+description: Prepare PostgreSQL and Drizzle-owned schema changes.
+icon: Database
+---
+
+# Database Setup
+
+`packages/db` owns schema and database access.
+
+Do not run migrations without explicit user approval.
+
+TASK-005 defines v0.1 SaaS schema and migration non-execution receipts.
+
+## Setup
+
+Follow the repository scripts and keep secrets in local environment files only.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/deployment/r2-storage](/docs/deployment/r2-storage)
+- [/docs/codebase/project-structure](/docs/codebase/project-structure)

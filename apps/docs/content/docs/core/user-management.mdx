@@ -1,0 +1,25 @@
+---
+title: User Management
+description: Admin user management scope and audit requirements.
+icon: Users
+---
+
+# User Management
+
+User management is implemented in TASK-010 for admin user list, detail, search, pagination, ban/unban, role changes, and audit log.
+
+Admin checks must be enforced server-side.
+
+Ordinary users must not access admin routes or mutations.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/email](/docs/core/email)
+- [/docs/codebase/project-structure](/docs/codebase/project-structure)

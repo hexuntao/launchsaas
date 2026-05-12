@@ -1,0 +1,25 @@
+---
+title: 文档配置
+description: 将 docs app 作为一等产品面进行配置。
+icon: BookOpen
+---
+
+# 文档配置
+
+`docsConfig` 管理 docs title、title template、description、URL、base path 和 sidebar 配置引用。
+
+docs app 是独立可部署应用；不要把它降级成 README 附录。
+
+保持英文和简体中文导航镜像一致。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/core/auth](/zh/docs/core/auth)
+- [/zh/docs/codebase/project-structure](/zh/docs/codebase/project-structure)

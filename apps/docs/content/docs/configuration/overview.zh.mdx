@@ -1,0 +1,25 @@
+---
+title: 配置概览
+description: 理解 packages/config 契约。
+icon: Settings
+---
+
+# 配置概览
+
+`packages/config` 是 LaunchSaaS 的静态定制中心。
+
+它导出 website、feature、navbar、footer、price、credits、docs 和 routes 默认值。
+
+配置包必须保持轻量，不读取 secret，也不导入 app 代码。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/configuration/website](/zh/docs/configuration/website)
+- [/zh/docs/configuration/features](/zh/docs/configuration/features)

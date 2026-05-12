@@ -1,0 +1,33 @@
+---
+title: Footer Configuration
+description: Keep footer links and attribution consistent.
+icon: PanelBottom
+---
+
+# Footer Configuration
+
+`footerConfig` owns footer groups, social links, and legal/documentation links.
+
+Footer copy may mention LaunchSaaS as built on LaunchBase.
+
+Do not remove upstream attribution from license or sync documentation.
+
+## Example
+
+```ts
+import { docsConfig, websiteConfig } from "@repo/config";
+
+console.log(websiteConfig.name, docsConfig.baseUrl);
+```
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/configuration/pricing](/docs/configuration/pricing)
+- [/docs/configuration/features](/docs/configuration/features)

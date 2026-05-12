@@ -1,0 +1,31 @@
+---
+title: Storage
+description: S3-compatible storage and Cloudflare R2 boundaries.
+icon: HardDrive
+---
+
+# Storage
+
+Storage is implemented in TASK-013 through `packages/storage` and upload API routes outside locale groups.
+
+The provider must enforce file size and MIME type limits and never expose credentials client-side.
+
+Orphan cleanup is exported for the worker task instead of embedded in web routes.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/worker/trigger-dev](/docs/worker/trigger-dev)
+- [/docs/deployment/r2-storage](/docs/deployment/r2-storage)

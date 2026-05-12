@@ -1,0 +1,31 @@
+---
+title: Stripe Webhook 配置
+description: 在 billing 实现后配置 Stripe webhook endpoint。
+icon: Webhook
+---
+
+# Stripe Webhook 配置
+
+Webhook route handler 必须位于 `apps/web/src/app/api/*`，不能放入 `[locale]`。
+
+验证 Stripe 签名，并存储已处理 event ID 以保证幂等。
+
+不要把前端 redirect 当作订阅状态权威。
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/deployment/database](/zh/docs/deployment/database)
+- [/zh/docs/core/billing](/zh/docs/core/billing)

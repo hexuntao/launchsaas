@@ -1,0 +1,33 @@
+---
+title: Configuration Overview
+description: Understand the packages/config contract.
+icon: Settings
+---
+
+# Configuration Overview
+
+`packages/config` is the static customization center for LaunchSaaS.
+
+It exports website, feature, navbar, footer, price, credits, docs, and route defaults.
+
+Configuration must stay dependency-light and must not read secrets or import app code.
+
+## Example
+
+```ts
+import { docsConfig, websiteConfig } from "@repo/config";
+
+console.log(websiteConfig.name, docsConfig.baseUrl);
+```
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/configuration/website](/docs/configuration/website)
+- [/docs/configuration/features](/docs/configuration/features)

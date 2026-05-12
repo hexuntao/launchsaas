@@ -10,7 +10,7 @@ export const i18n = defineI18n({
   languages: [...locales],
   defaultLanguage: defaultLocale,
   hideLocale: "default-locale",
-  parser: "dir",
+  parser: "dot",
 });
 
 export const i18nUI = defineI18nUI(i18n, {
@@ -58,12 +58,12 @@ export const dictionaries = {
         {
           title: "Start",
           description: "Install, configure env, run local services, and validate the workspace.",
-          href: "/docs/quick-start",
+          href: "/docs/getting-started/quick-start",
         },
         {
           title: "Architecture",
           description: "Understand apps, packages, boundaries, and the current monorepo contract.",
-          href: "/docs/architecture/monorepo-architecture",
+          href: "/docs/codebase/project-structure",
         },
         {
           title: "AI workflow",
@@ -73,7 +73,7 @@ export const dictionaries = {
         {
           title: "Deploy",
           description: "Deploy the web app to Vercel with pnpm, Turborepo, and managed services.",
-          href: "/docs/getting-started/deployment",
+          href: "/docs/deployment/vercel",
         },
       ],
     },
@@ -90,12 +90,12 @@ export const dictionaries = {
         {
           title: "开始",
           description: "安装、配置 env、启动本地服务，并验证 workspace。",
-          href: "/zh/docs/quick-start",
+          href: "/zh/docs/getting-started/quick-start",
         },
         {
           title: "架构",
           description: "理解 apps、packages、边界和当前 monorepo 契约。",
-          href: "/zh/docs/architecture/monorepo-architecture",
+          href: "/zh/docs/codebase/project-structure",
         },
         {
           title: "AI 工作流",
@@ -105,7 +105,7 @@ export const dictionaries = {
         {
           title: "部署",
           description: "使用 pnpm、Turborepo 和托管服务将 web app 部署到 Vercel。",
-          href: "/zh/docs/getting-started/deployment",
+          href: "/zh/docs/deployment/vercel",
         },
       ],
     },

@@ -1,0 +1,15 @@
+{
+  "title": "LaunchSaaS 文档",
+  "description": "LaunchSaaS 文档",
+  "root": true,
+  "icon": "BookOpen",
+  "pages": [
+    "introduction",
+    "getting-started",
+    "configuration",
+    "core",
+    "worker",
+    "deployment",
+    "codebase"
+  ]
+}

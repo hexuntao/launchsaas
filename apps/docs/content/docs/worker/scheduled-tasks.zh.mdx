@@ -1,0 +1,25 @@
+---
+title: 计划任务
+description: 维护工作流的计划任务要求。
+icon: CalendarClock
+---
+
+# 计划任务
+
+计划任务必须在适用时包含 timezone、TTL 和 idempotency key。
+
+credits expiration 和 billing sync 在对应 service function 存在后由 worker 负责。
+
+如果本地缺少外部凭证，记录 blocker 并验证静态类型。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/worker/deployment](/zh/docs/worker/deployment)
+- [/zh/docs/deployment/trigger-dev](/zh/docs/deployment/trigger-dev)

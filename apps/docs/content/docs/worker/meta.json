@@ -1,0 +1,9 @@
+{
+  "title": "Worker",
+  "pages": [
+    "trigger-dev",
+    "queues",
+    "scheduled-tasks",
+    "deployment"
+  ]
+}

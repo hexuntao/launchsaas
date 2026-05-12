@@ -1,0 +1,35 @@
+---
+title: Stripe Webhook Setup
+description: Configure Stripe webhook endpoints after billing implementation.
+icon: Webhook
+---
+
+# Stripe Webhook Setup
+
+Webhook route handlers must live under `apps/web/src/app/api/*`, not inside `[locale]`.
+
+Verify Stripe signatures and store processed event IDs for idempotency.
+
+Do not use frontend redirects as subscription state authority.
+
+## Setup
+
+Follow the repository scripts and keep secrets in local environment files only.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/deployment/database](/docs/deployment/database)
+- [/docs/core/billing](/docs/core/billing)

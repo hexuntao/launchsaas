@@ -1,0 +1,29 @@
+---
+title: Installation
+description: Install dependencies and understand the workspace prerequisites.
+icon: Package
+---
+
+# Installation
+
+LaunchSaaS requires Node.js 22 or newer and pnpm 10.
+
+Install workspace dependencies from the repository root.
+
+Do not install new dependencies for a TASK unless that TASK explicitly requires them and the operator approves.
+
+## Setup
+
+Follow the repository scripts and keep secrets in local environment files only.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/getting-started/environment](/docs/getting-started/environment)
+- [/docs/codebase/formatting-linting](/docs/codebase/formatting-linting)

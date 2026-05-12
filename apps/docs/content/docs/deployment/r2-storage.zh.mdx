@@ -1,0 +1,25 @@
+---
+title: R2 存储配置
+description: 配置 S3-compatible storage，且不暴露 secret。
+icon: HardDrive
+---
+
+# R2 存储配置
+
+Cloudflare R2 是默认文档化的 S3-compatible provider。
+
+凭证示例只能是 placeholder，并且应在代码读取后才添加。
+
+signed upload URL 和 deletion helper 会在 TASK-013 实现。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/deployment/environment-checklist](/zh/docs/deployment/environment-checklist)
+- [/zh/docs/core/storage](/zh/docs/core/storage)

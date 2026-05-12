@@ -1,0 +1,25 @@
+---
+title: 认证
+description: LaunchSaaS v0.1 的 SaaS 级认证范围。
+icon: ShieldCheck
+---
+
+# 认证
+
+Auth 由 `packages/auth` 管理，并导出 Better Auth server/client 入口。
+
+TASK-006 补齐邮箱密码、OAuth、邮箱验证、忘记密码、跳转和封禁用户保护。
+
+不要削弱 secure cookie、session、middleware 或 admin 保护行为。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/core/billing](/zh/docs/core/billing)
+- [/zh/docs/codebase/project-structure](/zh/docs/codebase/project-structure)

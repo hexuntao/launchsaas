@@ -1,0 +1,33 @@
+---
+title: Navbar Configuration
+description: Drive top-level navigation from config.
+icon: PanelTop
+---
+
+# Navbar Configuration
+
+`navbarConfig` should point to real product routes or documented external surfaces.
+
+Do not expose future capabilities as active routes unless the corresponding feature flag and page exist.
+
+Docs links should use the docs app URL from `websiteConfig`.
+
+## Example
+
+```ts
+import { docsConfig, websiteConfig } from "@repo/config";
+
+console.log(websiteConfig.name, docsConfig.baseUrl);
+```
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/configuration/footer](/docs/configuration/footer)
+- [/docs/configuration/docs](/docs/configuration/docs)

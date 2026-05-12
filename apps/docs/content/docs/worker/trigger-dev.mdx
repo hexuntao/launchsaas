@@ -1,0 +1,25 @@
+---
+title: Trigger.dev Worker
+description: Worker app scope for v0.1 background tasks.
+icon: Workflow
+---
+
+# Trigger.dev Worker
+
+`apps/worker` is created in TASK-009 and owns Trigger.dev queues and tasks.
+
+Do not create worker code before TASK-009.
+
+Production background tasks must not rely on cron-job.org.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/worker/queues](/docs/worker/queues)
+- [/docs/deployment/trigger-dev](/docs/deployment/trigger-dev)

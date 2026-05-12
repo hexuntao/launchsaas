@@ -1,0 +1,25 @@
+---
+title: 价格配置
+description: 配置价格展示，但不实现 billing 逻辑。
+icon: BadgeDollarSign
+---
+
+# 价格配置
+
+`priceConfig` 定义 UI 中展示的套餐和积分包文案。
+
+Stripe checkout、portal、webhook 和订阅同步在 TASK-007 实现。
+
+不要让前端 pricing 状态成为 billing 权威。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/core/billing](/zh/docs/core/billing)
+- [/zh/docs/configuration/credits](/zh/docs/configuration/credits)

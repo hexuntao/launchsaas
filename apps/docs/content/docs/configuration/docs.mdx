@@ -1,0 +1,33 @@
+---
+title: Docs Configuration
+description: Configure the docs app as a first-class product surface.
+icon: BookOpen
+---
+
+# Docs Configuration
+
+`docsConfig` owns docs title, title template, description, URL, base path, and sidebar config references.
+
+The docs app is independent and deployable; do not reduce it to a README appendix.
+
+Keep English and Simplified Chinese navigation mirrored.
+
+## Example
+
+```ts
+import { docsConfig, websiteConfig } from "@repo/config";
+
+console.log(websiteConfig.name, docsConfig.baseUrl);
+```
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/auth](/docs/core/auth)
+- [/docs/codebase/project-structure](/docs/codebase/project-structure)

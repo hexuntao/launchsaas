@@ -1,0 +1,33 @@
+---
+title: Pricing Configuration
+description: Configure pricing display without implementing billing logic.
+icon: BadgeDollarSign
+---
+
+# Pricing Configuration
+
+`priceConfig` defines display plans and credit package copy for the UI.
+
+Stripe checkout, portal, webhook, and subscription sync are implemented in TASK-007.
+
+Do not make frontend pricing state authoritative for billing.
+
+## Example
+
+```ts
+import { docsConfig, websiteConfig } from "@repo/config";
+
+console.log(websiteConfig.name, docsConfig.baseUrl);
+```
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/billing](/docs/core/billing)
+- [/docs/configuration/credits](/docs/configuration/credits)

@@ -1,0 +1,11 @@
+{
+  "title": "Deployment",
+  "pages": [
+    "vercel",
+    "trigger-dev",
+    "stripe-webhook",
+    "database",
+    "r2-storage",
+    "environment-checklist"
+  ]
+}

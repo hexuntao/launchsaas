@@ -1,0 +1,25 @@
+---
+title: 存储
+description: S3-compatible storage 与 Cloudflare R2 边界。
+icon: HardDrive
+---
+
+# 存储
+
+Storage 会在 TASK-013 通过 `packages/storage` 和 locale group 外的 upload API route 实现。
+
+provider 必须强制文件大小和 MIME type 限制，并且绝不在客户端暴露凭证。
+
+孤儿文件清理应导出给 worker task，而不是嵌入 web route。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/worker/trigger-dev](/zh/docs/worker/trigger-dev)
+- [/zh/docs/deployment/r2-storage](/zh/docs/deployment/r2-storage)

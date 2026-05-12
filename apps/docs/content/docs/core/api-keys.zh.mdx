@@ -1,0 +1,25 @@
+---
+title: API Keys
+description: API key 管理和验证边界。
+icon: KeyRound
+---
+
+# API Keys
+
+API keys 会在 TASK-011 通过 `packages/api-keys` 和 locale group 外的稳定 API route 实现。
+
+完整 key 只展示一次；持久化存储保存 hash、prefix、mask 元数据和时间戳。
+
+revoke 后必须立即验证失败。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/core/user-management](/zh/docs/core/user-management)
+- [/zh/docs/deployment/environment-checklist](/zh/docs/deployment/environment-checklist)

@@ -1,0 +1,33 @@
+---
+title: Credits
+description: Ledger-based credit accounting requirements.
+icon: Coins
+---
+
+# Credits
+
+Credits are implemented in TASK-008 as a traceable ledger package.
+
+The ledger supports grants, consumption, refunds, expiration, balance, and idempotency.
+
+Do not directly mutate a user credits field or allow negative balances.
+
+## Example
+
+```ts
+import { docsConfig, websiteConfig } from "@repo/config";
+
+console.log(websiteConfig.name, docsConfig.baseUrl);
+```
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/api-keys](/docs/core/api-keys)
+- [/docs/worker/scheduled-tasks](/docs/worker/scheduled-tasks)

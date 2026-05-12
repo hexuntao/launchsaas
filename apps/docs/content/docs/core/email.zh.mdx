@@ -1,0 +1,25 @@
+---
+title: 邮件与 Newsletter
+description: 交易邮件与 newsletter 基础。
+icon: Mail
+---
+
+# 邮件与 Newsletter
+
+邮件模板位于 `packages/email`；newsletter 行为会在 TASK-012 实现。
+
+验证过程中 build 或 test 不得发送真实邮件。
+
+只有 provider 代码读取后，provider env key 才能出现在示例中。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/core/storage](/zh/docs/core/storage)
+- [/zh/docs/deployment/environment-checklist](/zh/docs/deployment/environment-checklist)

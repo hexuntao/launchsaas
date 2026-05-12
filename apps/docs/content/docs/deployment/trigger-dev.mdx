@@ -1,0 +1,31 @@
+---
+title: Trigger.dev Deployment
+description: Deploy the worker app after TASK-009 creates it.
+icon: Workflow
+---
+
+# Trigger.dev Deployment
+
+Trigger.dev deployment requires the worker app, project configuration, and provider credentials.
+
+TASK-004 documents the path but does not create worker implementation.
+
+Final executable validation belongs to TASK-015.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/deployment/stripe-webhook](/docs/deployment/stripe-webhook)
+- [/docs/worker/trigger-dev](/docs/worker/trigger-dev)

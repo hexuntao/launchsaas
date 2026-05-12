@@ -1,0 +1,25 @@
+---
+title: Local Development
+description: Run the apps and validation commands used by the monorepo.
+icon: Terminal
+---
+
+# Local Development
+
+The docs app uses the `docs` package scripts and the root `pnpm docs:dev` / `pnpm docs:build` helpers.
+
+The web app is validated separately through `pnpm web:dev`, `pnpm web:build`, and root checks.
+
+Run the narrowest useful command while iterating, then record final verification in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/codebase/formatting-linting](/docs/codebase/formatting-linting)
+- [/docs/deployment/vercel](/docs/deployment/vercel)

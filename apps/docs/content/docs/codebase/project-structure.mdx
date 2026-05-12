@@ -1,0 +1,25 @@
+---
+title: Project Structure
+description: Understand app and package ownership before editing.
+icon: FolderTree
+---
+
+# Project Structure
+
+`apps/web` is the product app, `apps/docs` is the docs product, and `apps/worker` is created in TASK-009.
+
+Apps may depend on `@repo/*`; shared packages must not import from `apps/*`.
+
+`packages/config`, `packages/ui`, `packages/auth`, `packages/db`, `packages/redis`, `packages/rpc`, `packages/security`, `packages/analytics`, `packages/telemetry`, and `packages/email` are current workspace packages.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/codebase/formatting-linting](/docs/codebase/formatting-linting)
+- [/docs/configuration/overview](/docs/configuration/overview)

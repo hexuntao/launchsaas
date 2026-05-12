@@ -1,0 +1,25 @@
+---
+title: 积分
+description: 基于账本的积分会计要求。
+icon: Coins
+---
+
+# 积分
+
+Credits 会在 TASK-008 作为可追踪账本 package 实现。
+
+账本支持 grant、consume、refund、expire、balance 和 idempotency。
+
+不要直接修改 user credits 字段，也不要允许负余额。
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/zh/docs/core/api-keys](/zh/docs/core/api-keys)
+- [/zh/docs/worker/scheduled-tasks](/zh/docs/worker/scheduled-tasks)

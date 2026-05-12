@@ -1,0 +1,25 @@
+---
+title: Email and Newsletter
+description: Transactional email and newsletter foundation.
+icon: Mail
+---
+
+# Email and Newsletter
+
+Email templates live in `packages/email`; newsletter behavior is implemented in TASK-012.
+
+Validation must not send real email during build or tests.
+
+Provider env keys should appear only after provider code reads them.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/core/storage](/docs/core/storage)
+- [/docs/deployment/environment-checklist](/docs/deployment/environment-checklist)

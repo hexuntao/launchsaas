@@ -1,0 +1,31 @@
+---
+title: Vercel Deployment
+description: Deploy the web and docs apps to Vercel.
+icon: Cloud
+---
+
+# Vercel Deployment
+
+Deploy `apps/web` and `apps/docs` as separate Vercel projects or separately configured project targets.
+
+Use pnpm, Node.js 22, and the task-specific build commands from package scripts.
+
+Do not weaken CI or security checks to make deployment pass.
+
+## Checklist
+
+- Keep route handlers outside locale route groups.
+- Keep real credentials out of source control.
+- Record blocked external validation explicitly in the TASK receipt.
+
+## Verification
+
+```bash
+pnpm --filter docs typecheck
+pnpm docs:build
+```
+
+## Next Steps
+
+- [/docs/deployment/trigger-dev](/docs/deployment/trigger-dev)
+- [/docs/deployment/environment-checklist](/docs/deployment/environment-checklist)
